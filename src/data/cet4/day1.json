@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d1-01",
+    "word": "alter",
+    "phonetic": "/ˈɔːltə(r)/",
+    "pos": "v.",
+    "meaning": "改变；更改；修改",
+    "example": "Climate change may alter seasonal rainfall patterns across the continent.",
+    "exampleCn": "气候变化可能会改变整个大陆的季节性降雨模式。"
+  },
+  {
+    "id": "c4-d1-02",
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːm/",
+    "pos": "v.",
+    "meaning": "使彻底改变；改造；转化",
+    "example": "High-speed railways have transformed regional travel and commerce.",
+    "exampleCn": "高速铁路彻底改变了区域出行和商业往来。"
+  },
+  {
+    "id": "c4-d1-03",
+    "word": "expand",
+    "phonetic": "/ɪkˈspænd/",
+    "pos": "v.",
+    "meaning": "扩大；扩张；膨胀",
+    "example": "The library plans to expand its digital collection next semester.",
+    "exampleCn": "图书馆计划下学期扩充其数字馆藏。"
+  },
+  {
+    "id": "c4-d1-04",
+    "word": "shrink",
+    "phonetic": "/ʃrɪŋk/",
+    "pos": "v.",
+    "meaning": "缩小；减少；萎缩",
+    "example": "Arctic sea ice continues to shrink during warmer summer months.",
+    "exampleCn": "在较为温暖的夏季，北极海冰持续萎缩。"
+  },
+  {
+    "id": "c4-d1-05",
+    "word": "decline",
+    "phonetic": "/dɪˈklaɪn/",
+    "pos": "v./n.",
+    "meaning": "下降；衰退；婉拒",
+    "example": "Newspaper print circulation has declined steadily over the past decade.",
+    "exampleCn": "过去十年里，纸质报纸的发行量稳步下降。"
+  },
+  {
+    "id": "c4-d1-06",
+    "word": "accelerate",
+    "phonetic": "/əkˈseləreɪt/",
+    "pos": "v.",
+    "meaning": "加速；促进；加快",
+    "example": "Online shopping habits accelerated rapidly during recent years.",
+    "exampleCn": "近年来，网购习惯迅速普及并加快发展。"
+  },
+  {
+    "id": "c4-d1-07",
+    "word": "gradual",
+    "phonetic": "/ˈɡrædʒuəl/",
+    "pos": "adj.",
+    "meaning": "逐渐的；逐步的",
+    "example": "A gradual shift toward electric buses is reducing urban noise.",
+    "exampleCn": "向电动公交车的逐步转变正在减少城市噪音。"
+  },
+  {
+    "id": "c4-d1-08",
+    "word": "dramatic",
+    "phonetic": "/drəˈmætɪk/",
+    "pos": "adj.",
+    "meaning": "剧烈的；显著的；戏剧性的",
+    "example": "There has been a dramatic increase in mobile payment usage.",
+    "exampleCn": "移动支付的使用量出现了剧烈增长。"
+  },
+  {
+    "id": "c4-d1-09",
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "pos": "adj.",
+    "meaning": "重大的；显著的；有意义的",
+    "example": "Regular exercise makes a significant difference to heart health.",
+    "exampleCn": "规律锻炼对心脏健康有显著影响。"
+  },
+  {
+    "id": "c4-d1-10",
+    "word": "impact",
+    "phonetic": "/ˈɪmpækt/",
+    "pos": "n./v.",
+    "meaning": "影响；冲击；撞击",
+    "example": "Plastic waste has a lasting impact on marine wildlife.",
+    "exampleCn": "塑料垃圾对海洋野生动物有着持久的影响。"
+  },
+  {
+    "id": "c4-d1-11",
+    "word": "influence",
+    "phonetic": "/ˈɪnfluəns/",
+    "pos": "n./v.",
+    "meaning": "影响；势力；感化",
+    "example": "Peer groups strongly influence teenagers' reading preferences.",
+    "exampleCn": "同伴群体强烈影响青少年的阅读偏好。"
+  },
+  {
+    "id": "c4-d1-12",
+    "word": "consequence",
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "pos": "n.",
+    "meaning": "结果；后果；重要性",
+    "example": "Ignoring minor repairs can have costly consequences later.",
+    "exampleCn": "忽视小修小补日后可能会带来代价高昂的后果。"
+  },
+  {
+    "id": "c4-d1-13",
+    "word": "outcome",
+    "phonetic": "/ˈaʊtkʌm/",
+    "pos": "n.",
+    "meaning": "结果；成果；结局",
+    "example": "Preparation is the key factor behind any successful exam outcome.",
+    "exampleCn": "充分准备是任何考试取得好结果的关键因素。"
+  },
+  {
+    "id": "c4-d1-14",
+    "word": "trend",
+    "phonetic": "/trend/",
+    "pos": "n./v.",
+    "meaning": "趋势；倾向；流行",
+    "example": "Flexible work hours are becoming a lasting workplace trend.",
+    "exampleCn": "弹性工作时间正在成为一种持久的职场趋势。"
+  },
+  {
+    "id": "c4-d1-15",
+    "word": "tendency",
+    "phonetic": "/ˈtendənsi/",
+    "pos": "n.",
+    "meaning": "倾向；趋势；习性",
+    "example": "People have a natural tendency to remember emotional events longer.",
+    "exampleCn": "人们天生倾向于更长久地记住带有情感的事件。"
+  },
+  {
+    "id": "c4-d1-16",
+    "word": "shift",
+    "phonetic": "/ʃɪft/",
+    "pos": "v./n.",
+    "meaning": "转移；转变；轮班",
+    "example": "Consumer attention has shifted from print ads to short videos.",
+    "exampleCn": "消费者的注意力已从平面广告转向短视频。"
+  },
+  {
+    "id": "c4-d1-17",
+    "word": "transition",
+    "phonetic": "/trænˈzɪʃn/",
+    "pos": "n./v.",
+    "meaning": "过渡；转变；转型",
+    "example": "Orientation week helps freshmen make a smooth transition to college.",
+    "exampleCn": "迎新周帮助大一新生平稳过渡到大学生活。"
+  },
+  {
+    "id": "c4-d1-18",
+    "word": "emerge",
+    "phonetic": "/ɪˈmɜːdʒ/",
+    "pos": "v.",
+    "meaning": "出现；浮现；显露",
+    "example": "New career paths continue to emerge as clean energy grows.",
+    "exampleCn": "随着清洁能源的发展，新的职业道路不断涌现。"
+  },
+  {
+    "id": "c4-d1-19",
+    "word": "vanish",
+    "phonetic": "/ˈvænɪʃ/",
+    "pos": "v.",
+    "meaning": "消失；突然不见；绝迹",
+    "example": "Many traditional paper tickets have nearly vanished from stations.",
+    "exampleCn": "许多传统纸质车票几乎已经从车站消失。"
+  },
+  {
+    "id": "c4-d1-20",
+    "word": "collapse",
+    "phonetic": "/kəˈlæps/",
+    "pos": "v./n.",
+    "meaning": "倒塌；崩溃；暴跌",
+    "example": "Without maintenance, old bridges face the risk of structural collapse.",
+    "exampleCn": "如果缺乏维护，老旧桥梁将面临结构倒塌的风险。"
+  },
+  {
+    "id": "c4-d1-21",
+    "word": "recover",
+    "phonetic": "/rɪˈkʌvə(r)/",
+    "pos": "v.",
+    "meaning": "恢复；康复；挽回",
+    "example": "Local tourism began to recover quickly after the highway reopened.",
+    "exampleCn": "公路重新开放后，当地旅游业开始迅速恢复。"
+  },
+  {
+    "id": "c4-d1-22",
+    "word": "restore",
+    "phonetic": "/rɪˈstɔː(r)/",
+    "pos": "v.",
+    "meaning": "恢复；修复；归还",
+    "example": "Volunteers worked all weekend to restore the historic park.",
+    "exampleCn": "志愿者整个周末都在努力修复这座历史悠久的公园。"
+  },
+  {
+    "id": "c4-d1-23",
+    "word": "reverse",
+    "phonetic": "/rɪˈvɜːs/",
+    "pos": "v./adj.",
+    "meaning": "逆转；颠倒；相反的",
+    "example": "Planting trees can help reverse soil loss in dry regions.",
+    "exampleCn": "植树有助于逆转干旱地区的水土流失。"
+  },
+  {
+    "id": "c4-d1-24",
+    "word": "boost",
+    "phonetic": "/buːst/",
+    "pos": "v./n.",
+    "meaning": "促进；提高；鼓舞",
+    "example": "Morning sunlight can boost mood and daytime alertness.",
+    "exampleCn": "清晨的阳光可以改善情绪并提高白天的警觉性。"
+  },
+  {
+    "id": "c4-d1-25",
+    "word": "enhance",
+    "phonetic": "/ɪnˈhɑːns/",
+    "pos": "v.",
+    "meaning": "提高；增强；改善",
+    "example": "Subtitles can enhance listening comprehension for language learners.",
+    "exampleCn": "字幕可以提高语言学习者的听力理解能力。"
+  },
+  {
+    "id": "c4-d1-26",
+    "word": "weaken",
+    "phonetic": "/ˈwiːkən/",
+    "pos": "v.",
+    "meaning": "削弱；变弱；动摇",
+    "example": "Constant interruptions weaken focus during deep reading.",
+    "exampleCn": "不断的打断会削弱深度阅读时的专注力。"
+  },
+  {
+    "id": "c4-d1-27",
+    "word": "strengthen",
+    "phonetic": "/ˈstreŋθn/",
+    "pos": "v.",
+    "meaning": "加强；巩固；变强",
+    "example": "Community sports clubs help strengthen neighborhood ties.",
+    "exampleCn": "社区体育俱乐部有助于加强邻里联系。"
+  },
+  {
+    "id": "c4-d1-28",
+    "word": "reduce",
+    "phonetic": "/rɪˈdjuːs/",
+    "pos": "v.",
+    "meaning": "减少；降低；缩减",
+    "example": "LED streetlights can reduce municipal electricity bills by half.",
+    "exampleCn": "LED路灯可以将市政电费减少一半。"
+  },
+  {
+    "id": "c4-d1-29",
+    "word": "increase",
+    "phonetic": "/ɪnˈkriːs/",
+    "pos": "v./n.",
+    "meaning": "增加；增长；提高",
+    "example": "Bike lanes have led to a steady increase in daily cycling.",
+    "exampleCn": "自行车道带来了日常骑行量的稳步增长。"
+  },
+  {
+    "id": "c4-d1-30",
+    "word": "stable",
+    "phonetic": "/ˈsteɪbl/",
+    "pos": "adj.",
+    "meaning": "稳定的；稳固的；沉稳的",
+    "example": "A stable sleep schedule supports better memory consolidation.",
+    "exampleCn": "稳定的睡眠作息有助于更好地巩固记忆。"
+  },
+  {
+    "id": "c4-d1-31",
+    "word": "steady",
+    "phonetic": "/ˈstedi/",
+    "pos": "adj.",
+    "meaning": "稳定的；持续的；稳步的",
+    "example": "The city has seen steady progress in air quality since 2020.",
+    "exampleCn": "自2020年以来，该市的空气质量取得了稳步改善。"
+  },
+  {
+    "id": "c4-d1-32",
+    "word": "rapid",
+    "phonetic": "/ˈræpɪd/",
+    "pos": "adj.",
+    "meaning": "迅速的；快速的",
+    "example": "Rapid urbanization has reshaped coastal towns across the region.",
+    "exampleCn": "快速的城市化重塑了该地区的沿海城镇。"
+  },
+  {
+    "id": "c4-d1-33",
+    "word": "constant",
+    "phonetic": "/ˈkɒnstənt/",
+    "pos": "adj.",
+    "meaning": "持续不断的；恒定的",
+    "example": "Technology requires constant learning to stay up to date.",
+    "exampleCn": "技术领域需要不断学习才能跟上时代。"
+  },
+  {
+    "id": "c4-d1-34",
+    "word": "intense",
+    "phonetic": "/ɪnˈtens/",
+    "pos": "adj.",
+    "meaning": "强烈的；激烈的；紧张的",
+    "example": "Intense summer heat waves are becoming more common.",
+    "exampleCn": "强烈的夏季热浪正变得越来越常见。"
+  },
+  {
+    "id": "c4-d1-35",
+    "word": "severe",
+    "phonetic": "/sɪˈvɪə(r)/",
+    "pos": "adj.",
+    "meaning": "严重的；严厉的；剧烈的",
+    "example": "Severe storms delayed flights at several major airports.",
+    "exampleCn": "强风暴延误了多个主要机场的航班。"
+  },
+  {
+    "id": "c4-d1-36",
+    "word": "mild",
+    "phonetic": "/maɪld/",
+    "pos": "adj.",
+    "meaning": "温和的；轻微的；温暖的",
+    "example": "The coastal city enjoys mild winters and cool summers.",
+    "exampleCn": "这座沿海城市冬季温和，夏季凉爽。"
+  },
+  {
+    "id": "c4-d1-37",
+    "word": "initial",
+    "phonetic": "/ɪˈnɪʃl/",
+    "pos": "adj.",
+    "meaning": "最初的；开始的",
+    "example": "Initial reactions to the new campus app were very positive.",
+    "exampleCn": "大家对这款新校园应用的最初反响非常积极。"
+  },
+  {
+    "id": "c4-d1-38",
+    "word": "ultimate",
+    "phonetic": "/ˈʌltɪmət/",
+    "pos": "adj.",
+    "meaning": "最终的；根本的；极限的",
+    "example": "The ultimate goal of the course is fluent everyday communication.",
+    "exampleCn": "这门课程的最终目标是实现流利的日常交流。"
+  },
+  {
+    "id": "c4-d1-39",
+    "word": "eventual",
+    "phonetic": "/ɪˈventʃuəl/",
+    "pos": "adj.",
+    "meaning": "最终的；结果的",
+    "example": "Patient practice leads to eventual mastery of difficult skills.",
+    "exampleCn": "耐心的练习最终会让人掌握困难的技能。"
+  },
+  {
+    "id": "c4-d1-40",
+    "word": "lasting",
+    "phonetic": "/ˈlɑːstɪŋ/",
+    "pos": "adj.",
+    "meaning": "持久的；永久的",
+    "example": "Good teachers leave a lasting impression on their students.",
+    "exampleCn": "好老师会给学生留下持久的印象。"
+  },
+  {
+    "id": "c4-d1-41",
+    "word": "temporary",
+    "phonetic": "/ˈtemprəri/",
+    "pos": "adj.",
+    "meaning": "暂时的；临时的",
+    "example": "The library opened a temporary reading room during renovations.",
+    "exampleCn": "图书馆在翻修期间开放了一间临时阅览室。"
+  },
+  {
+    "id": "c4-d1-42",
+    "word": "permanent",
+    "phonetic": "/ˈpɜːmənənt/",
+    "pos": "adj.",
+    "meaning": "永久的；长期的",
+    "example": "Remote work has become a permanent option at many companies.",
+    "exampleCn": "远程办公已成为许多公司的长期选择。"
+  },
+  {
+    "id": "c4-d1-43",
+    "word": "arouse",
+    "phonetic": "/əˈraʊz/",
+    "pos": "v.",
+    "meaning": "引起；唤起；激发",
+    "example": "The documentary helped arouse public interest in ocean protection.",
+    "exampleCn": "这部纪录片有助于唤起公众对海洋保护的兴趣。"
+  },
+  {
+    "id": "c4-d1-44",
+    "word": "spark",
+    "phonetic": "/spɑːk/",
+    "pos": "v./n.",
+    "meaning": "引发；激发；火花",
+    "example": "A single question in class can spark a lively discussion.",
+    "exampleCn": "课堂上的一个问题就能引发热烈的讨论。"
+  },
+  {
+    "id": "c4-d1-45",
+    "word": "promote",
+    "phonetic": "/prəˈməʊt/",
+    "pos": "v.",
+    "meaning": "促进；推广；晋升",
+    "example": "Cities are building more parks to promote outdoor fitness.",
+    "exampleCn": "城市正在建设更多公园以促进户外健身。"
+  },
+  {
+    "id": "c4-d1-46",
+    "word": "prevent",
+    "phonetic": "/prɪˈvent/",
+    "pos": "v.",
+    "meaning": "阻止；预防；妨碍",
+    "example": "Washing hands regularly helps prevent seasonal infections.",
+    "exampleCn": "经常洗手有助于预防季节性传染病。"
+  },
+  {
+    "id": "c4-d1-47",
+    "word": "restrict",
+    "phonetic": "/rɪˈstrɪkt/",
+    "pos": "v.",
+    "meaning": "限制；约束；限定",
+    "example": "Some schools restrict smartphone use during classroom hours.",
+    "exampleCn": "一些学校限制上课期间使用智能手机。"
+  },
+  {
+    "id": "c4-d1-48",
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "pos": "v./n.",
+    "meaning": "推迟；延误；耽搁",
+    "example": "Heavy fog may delay morning commuter trains by twenty minutes.",
+    "exampleCn": "大雾可能会使早高峰通勤列车延误二十分钟。"
+  },
+  {
+    "id": "c4-d1-49",
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "pos": "v.",
+    "meaning": "维持；保持；维修",
+    "example": "It is easier to maintain good habits than to rebuild them later.",
+    "exampleCn": "保持好习惯比日后重建要容易得多。"
+  },
+  {
+    "id": "c4-d1-50",
+    "word": "sustain",
+    "phonetic": "/səˈsteɪn/",
+    "pos": "v.",
+    "meaning": "维持；支撑；承受",
+    "example": "Small daily goals help learners sustain motivation over time.",
+    "exampleCn": "每天的小目标有助于学习者长期保持动力。"
+  }
+]

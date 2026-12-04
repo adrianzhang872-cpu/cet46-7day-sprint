@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d7-01",
+    "word": "mental",
+    "phonetic": "/ˈmentl/",
+    "pos": "adj.",
+    "meaning": "心理的；精神的；脑力的",
+    "example": "Universities provide free counseling to support student mental health.",
+    "exampleCn": "大学提供免费心理咨询以支持学生的心理健康。"
+  },
+  {
+    "id": "c4-d7-02",
+    "word": "physical",
+    "phonetic": "/ˈfɪzɪkl/",
+    "pos": "adj.",
+    "meaning": "身体的；物理的；物质的",
+    "example": "Regular physical activity relieves stress and sharpens focus.",
+    "exampleCn": "规律的身体锻炼能缓解压力并提高专注力。"
+  },
+  {
+    "id": "c4-d7-03",
+    "word": "emotion",
+    "phonetic": "/ɪˈməʊʃn/",
+    "pos": "n.",
+    "meaning": "情绪；情感；感情",
+    "example": "Writing in a journal helps people process strong emotions.",
+    "exampleCn": "写日记有助于人们梳理强烈的情绪。"
+  },
+  {
+    "id": "c4-d7-04",
+    "word": "mood",
+    "phonetic": "/muːd/",
+    "pos": "n.",
+    "meaning": "心情；情绪；氛围",
+    "example": "Listening to upbeat music can lift your mood in minutes.",
+    "exampleCn": "听欢快的音乐能在几分钟内改善你的心情。"
+  },
+  {
+    "id": "c4-d7-05",
+    "word": "stress",
+    "phonetic": "/stres/",
+    "pos": "n./v.",
+    "meaning": "压力；紧张；强调",
+    "example": "Deep breathing is a quick way to calm pre-speech stress.",
+    "exampleCn": "深呼吸是平复演讲前紧张压力的快捷方法。"
+  },
+  {
+    "id": "c4-d7-06",
+    "word": "pressure",
+    "phonetic": "/ˈpreʃə(r)/",
+    "pos": "n./v.",
+    "meaning": "压力；压强；施压",
+    "example": "Good planning reduces last-minute deadline pressure.",
+    "exampleCn": "良好的规划能减轻临近截止日期的压力。"
+  },
+  {
+    "id": "c4-d7-07",
+    "word": "relieve",
+    "phonetic": "/rɪˈliːv/",
+    "pos": "v.",
+    "meaning": "缓解；减轻；解除",
+    "example": "A warm cup of tea can help relieve a sore throat.",
+    "exampleCn": "一杯热茶有助于缓解喉咙痛。"
+  },
+  {
+    "id": "c4-d7-08",
+    "word": "relax",
+    "phonetic": "/rɪˈlæks/",
+    "pos": "v.",
+    "meaning": "放松；休息；放宽",
+    "example": "Taking a walk by the lake is my favorite way to relax.",
+    "exampleCn": "在湖边散步是我最喜欢的放松方式。"
+  },
+  {
+    "id": "c4-d7-09",
+    "word": "confident",
+    "phonetic": "/ˈkɒnfɪdənt/",
+    "pos": "adj.",
+    "meaning": "自信的；有把握的",
+    "example": "Mock interviews make job applicants feel far more confident.",
+    "exampleCn": "模拟面试让求职者感到自信得多。"
+  },
+  {
+    "id": "c4-d7-10",
+    "word": "curious",
+    "phonetic": "/ˈkjʊəriəs/",
+    "pos": "adj.",
+    "meaning": "好奇的；求知欲强的",
+    "example": "Children are naturally curious about how stars shine at night.",
+    "exampleCn": "孩子们天生对夜晚星星为什么发光充满好奇。"
+  },
+  {
+    "id": "c4-d7-11",
+    "word": "eager",
+    "phonetic": "/ˈiːɡə(r)/",
+    "pos": "adj.",
+    "meaning": "渴望的；热切的",
+    "example": "Exchange students are eager to taste authentic local dishes.",
+    "exampleCn": "交换生热切盼望品尝地道的当地美食。"
+  },
+  {
+    "id": "c4-d7-12",
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "pos": "adj./n.",
+    "meaning": "有耐心的；病人",
+    "example": "Language fluency rewards learners who remain patient and steady.",
+    "exampleCn": "语言流利度会回报那些保持耐心和稳步积累的学习者。"
+  },
+  {
+    "id": "c4-d7-13",
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "pos": "n.",
+    "meaning": "习惯；习性",
+    "example": "Reviewing ten words over breakfast is an easy daily habit.",
+    "exampleCn": "早餐时复习十个单词是一个轻松的日常习惯。"
+  },
+  {
+    "id": "c4-d7-14",
+    "word": "diet",
+    "phonetic": "/ˈdaɪət/",
+    "pos": "n.",
+    "meaning": "日常饮食；节食",
+    "example": "A balanced diet rich in vegetables supports steady energy.",
+    "exampleCn": "富含蔬菜的均衡饮食有助于保持充沛精力。"
+  },
+  {
+    "id": "c4-d7-15",
+    "word": "disease",
+    "phonetic": "/dɪˈziːz/",
+    "pos": "n.",
+    "meaning": "疾病；病害",
+    "example": "Annual checkups help doctors detect chronic disease early.",
+    "exampleCn": "年度体检帮助医生及早发现慢性疾病。"
+  },
+  {
+    "id": "c4-d7-16",
+    "word": "medical",
+    "phonetic": "/ˈmedɪkl/",
+    "pos": "adj.",
+    "meaning": "医学的；医疗的",
+    "example": "Community clinics provide affordable basic medical care.",
+    "exampleCn": "社区诊所提供平价的基础医疗服务。"
+  },
+  {
+    "id": "c4-d7-17",
+    "word": "fitness",
+    "phonetic": "/ˈfɪtnəs/",
+    "pos": "n.",
+    "meaning": "健康；健壮；健身",
+    "example": "Stair climbing is a simple way to improve cardiovascular fitness.",
+    "exampleCn": "爬楼梯是提升心肺健康的简单方法。"
+  },
+  {
+    "id": "c4-d7-18",
+    "word": "healthy",
+    "phonetic": "/ˈhelθi/",
+    "pos": "adj.",
+    "meaning": "健康的；有益健康的",
+    "example": "Cooking meals at home makes healthy eating more affordable.",
+    "exampleCn": "在家做饭让健康饮食更加实惠。"
+  },
+  {
+    "id": "c4-d7-19",
+    "word": "education",
+    "phonetic": "/ˌedʒuˈkeɪʃn/",
+    "pos": "n.",
+    "meaning": "教育；培养；训练",
+    "example": "Lifelong education keeps minds active in a changing world.",
+    "exampleCn": "终身教育让人们在变化的世界中保持思维活跃。"
+  },
+  {
+    "id": "c4-d7-20",
+    "word": "academic",
+    "phonetic": "/ˌækəˈdemɪk/",
+    "pos": "adj.",
+    "meaning": "学术的；学业的；学院的",
+    "example": "Time-blocking apps help freshmen balance social and academic life.",
+    "exampleCn": "时间规划应用帮助新生平衡社交与学业生活。"
+  },
+  {
+    "id": "c4-d7-21",
+    "word": "knowledge",
+    "phonetic": "/ˈnɒlɪdʒ/",
+    "pos": "n.",
+    "meaning": "知识；学问；知晓",
+    "example": "Teaching others is a great way to solidify your own knowledge.",
+    "exampleCn": "教会别人是巩固自身知识的绝佳方式。"
+  },
+  {
+    "id": "c4-d7-22",
+    "word": "skill",
+    "phonetic": "/skɪl/",
+    "pos": "n.",
+    "meaning": "技能；技巧；本领",
+    "example": "Public speaking is a practical skill that improves with practice.",
+    "exampleCn": "公开演讲是一项越练越强的实用技能。"
+  },
+  {
+    "id": "c4-d7-23",
+    "word": "talent",
+    "phonetic": "/ˈtælənt/",
+    "pos": "n.",
+    "meaning": "天赋；人才；才华",
+    "example": "Campus music festivals showcase hidden student talent.",
+    "exampleCn": "校园音乐节展现了学生们隐藏的才华。"
+  },
+  {
+    "id": "c4-d7-24",
+    "word": "memory",
+    "phonetic": "/ˈmeməri/",
+    "pos": "n.",
+    "meaning": "记忆力；回忆；内存",
+    "example": "Reviewing words before bed strengthens long-term memory.",
+    "exampleCn": "睡前复习单词能增强长期记忆。"
+  },
+  {
+    "id": "c4-d7-25",
+    "word": "concentrate",
+    "phonetic": "/ˈkɒnsntreɪt/",
+    "pos": "v.",
+    "meaning": "集中注意力；专心；浓缩",
+    "example": "Putting your phone in another room helps you concentrate.",
+    "exampleCn": "把手机放到另一个房间有助于你集中注意力。"
+  },
+  {
+    "id": "c4-d7-26",
+    "word": "focus",
+    "phonetic": "/ˈfəʊkəs/",
+    "pos": "v./n.",
+    "meaning": "专注；聚焦；焦点",
+    "example": "Pomodoro timers train the brain to focus for twenty-five minutes.",
+    "exampleCn": "番茄钟训练大脑持续专注二十五分钟。"
+  },
+  {
+    "id": "c4-d7-27",
+    "word": "comprehend",
+    "phonetic": "/ˌkɒmprɪˈhend/",
+    "pos": "v.",
+    "meaning": "理解；领悟",
+    "example": "Knowing core vocabulary helps you comprehend long reading passages.",
+    "exampleCn": "掌握核心词汇有助于你读懂长篇阅读文章。"
+  },
+  {
+    "id": "c4-d7-28",
+    "word": "master",
+    "phonetic": "/ˈmɑːstə(r)/",
+    "pos": "v./n.",
+    "meaning": "精通；掌握；硕士；大师",
+    "example": "Seven days of focused practice can help you master core words.",
+    "exampleCn": "七天的专注练习能帮你掌握核心词汇。"
+  },
+  {
+    "id": "c4-d7-29",
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "pos": "v./n.",
+    "meaning": "复习；回顾；评论",
+    "example": "Spend ten minutes each evening to review words you missed.",
+    "exampleCn": "每晚花十分钟复习答错的单词。"
+  },
+  {
+    "id": "c4-d7-30",
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒuət/",
+    "pos": "n./v.",
+    "meaning": "毕业生；大学毕业",
+    "example": "Engineering graduates are in strong demand across manufacturing.",
+    "exampleCn": "工程类毕业生在制造业领域需求旺盛。"
+  },
+  {
+    "id": "c4-d7-31",
+    "word": "as a result",
+    "phonetic": "/æz ə rɪˈzʌlt/",
+    "pos": "phr.",
+    "meaning": "结果；因此",
+    "example": "Subway lines expanded; as a result, commuting times dropped.",
+    "exampleCn": "地铁线路扩建了；因此，通勤时间缩短了。"
+  },
+  {
+    "id": "c4-d7-32",
+    "word": "in addition",
+    "phonetic": "/ɪn əˈdɪʃn/",
+    "pos": "phr.",
+    "meaning": "此外；另外",
+    "example": "Cycling saves money; in addition, it keeps you fit.",
+    "exampleCn": "骑行不仅省钱；此外，它还能让你保持健康。"
+  },
+  {
+    "id": "c4-d7-33",
+    "word": "on the contrary",
+    "phonetic": "/ɒn ðə ˈkɒntrəri/",
+    "pos": "phr.",
+    "meaning": "恰恰相反",
+    "example": "Naps are not lazy; on the contrary, they boost afternoon focus.",
+    "exampleCn": "午睡并非偷懒；恰恰相反，它能提升下午的专注力。"
+  },
+  {
+    "id": "c4-d7-34",
+    "word": "in other words",
+    "phonetic": "/ɪn ˈʌðə wɜːdz/",
+    "pos": "phr.",
+    "meaning": "换句话说；也就是说",
+    "example": "Consistency matters most—in other words, study a little daily.",
+    "exampleCn": "坚持最重要——换句话说，每天都要学一点。"
+  },
+  {
+    "id": "c4-d7-35",
+    "word": "for instance",
+    "phonetic": "/fɔːr ˈɪnstəns/",
+    "pos": "phr.",
+    "meaning": "例如；举例来说",
+    "example": "Simple habits—for instance, carrying a water bottle—cut waste.",
+    "exampleCn": "简单的习惯——例如随身带水杯——就能减少浪费。"
+  },
+  {
+    "id": "c4-d7-36",
+    "word": "due to",
+    "phonetic": "/djuː tuː/",
+    "pos": "phr.",
+    "meaning": "由于；因为",
+    "example": "The outdoor concert was moved indoors due to sudden rain.",
+    "exampleCn": "由于突降大雨，户外音乐会改到了室内举行。"
+  },
+  {
+    "id": "c4-d7-37",
+    "word": "thanks to",
+    "phonetic": "/θæŋks tuː/",
+    "pos": "phr.",
+    "meaning": "多亏；归功于",
+    "example": "Thanks to mobile dictionaries, looking up words takes seconds.",
+    "exampleCn": "多亏了手机词典，查单词只需几秒钟。"
+  },
+  {
+    "id": "c4-d7-38",
+    "word": "instead of",
+    "phonetic": "/ɪnˈsted əv/",
+    "pos": "phr.",
+    "meaning": "代替；而不是",
+    "example": "Try summarizing paragraphs in your own words instead of copying.",
+    "exampleCn": "试着用自己的话概括段落，而不是照抄。"
+  },
+  {
+    "id": "c4-d7-39",
+    "word": "regardless of",
+    "phonetic": "/rɪˈɡɑːdləs əv/",
+    "pos": "phr.",
+    "meaning": "不管；不顾",
+    "example": "The library welcomes all readers regardless of age.",
+    "exampleCn": "无论年龄大小，图书馆欢迎所有读者。"
+  },
+  {
+    "id": "c4-d7-40",
+    "word": "apart from",
+    "phonetic": "/əˈpɑːt frɒm/",
+    "pos": "phr.",
+    "meaning": "除了…之外（还有/别无）",
+    "example": "Apart from English, she is also learning conversational Spanish.",
+    "exampleCn": "除了英语之外，她还在学习日常西班牙语会话。"
+  },
+  {
+    "id": "c4-d7-41",
+    "word": "lead to",
+    "phonetic": "/liːd tuː/",
+    "pos": "phr.",
+    "meaning": "导致；通向",
+    "example": "Lack of sleep can easily lead to careless mistakes on tests.",
+    "exampleCn": "睡眠不足很容易导致考试时出现粗心错误。"
+  },
+  {
+    "id": "c4-d7-42",
+    "word": "result in",
+    "phonetic": "/rɪˈzʌlt ɪn/",
+    "pos": "phr.",
+    "meaning": "导致；造成…结果",
+    "example": "Clear road signs result in smoother traffic at intersections.",
+    "exampleCn": "清晰的路标使十字路口的交通更加顺畅。"
+  },
+  {
+    "id": "c4-d7-43",
+    "word": "rely on",
+    "phonetic": "/rɪˈlaɪ ɒn/",
+    "pos": "phr.",
+    "meaning": "依靠；依赖；信赖",
+    "example": "Commuters rely on subway trains for punctual morning travel.",
+    "exampleCn": "通勤族依靠地铁实现准时的早间出行。"
+  },
+  {
+    "id": "c4-d7-44",
+    "word": "depend on",
+    "phonetic": "/dɪˈpend ɒn/",
+    "pos": "phr.",
+    "meaning": "取决于；依赖；依靠",
+    "example": "Outdoor picnic plans depend on Saturday's weather forecast.",
+    "exampleCn": "户外野餐计划取决于周六的天气预报。"
+  },
+  {
+    "id": "c4-d7-45",
+    "word": "deal with",
+    "phonetic": "/diːl wɪð/",
+    "pos": "phr.",
+    "meaning": "处理；应对；涉及",
+    "example": "Breaking tasks into steps helps you deal with busy weeks.",
+    "exampleCn": "把任务拆分成小步骤有助于你应对繁忙的一周。"
+  },
+  {
+    "id": "c4-d7-46",
+    "word": "cope with",
+    "phonetic": "/kəʊp wɪð/",
+    "pos": "phr.",
+    "meaning": "应对；妥善处理",
+    "example": "Supportive friends help freshmen cope with homesickness.",
+    "exampleCn": "互相支持的朋友帮助新生应对想家情绪。"
+  },
+  {
+    "id": "c4-d7-47",
+    "word": "take advantage of",
+    "phonetic": "/teɪk ədˈvɑːntɪdʒ əv/",
+    "pos": "phr.",
+    "meaning": "充分利用；利用（机会）",
+    "example": "Students should take advantage of free campus writing tutors.",
+    "exampleCn": "学生应当充分利用免费的校园写作辅导资源。"
+  },
+  {
+    "id": "c4-d7-48",
+    "word": "pay attention to",
+    "phonetic": "/peɪ əˈtenʃn tuː/",
+    "pos": "phr.",
+    "meaning": "注意；关注；重视",
+    "example": "Pay attention to transition words when reading CET passages.",
+    "exampleCn": "做四六级阅读时要注意转折与逻辑连接词。"
+  },
+  {
+    "id": "c4-d7-49",
+    "word": "play a role in",
+    "phonetic": "/pleɪ ə rəʊl ɪn/",
+    "pos": "phr.",
+    "meaning": "在…中发挥作用",
+    "example": "Daily habits play a role in shaping long-term health.",
+    "exampleCn": "日常习惯在塑造长期健康方面发挥着重要作用。"
+  },
+  {
+    "id": "c4-d7-50",
+    "word": "keep track of",
+    "phonetic": "/kiːp træk əv/",
+    "pos": "phr.",
+    "meaning": "记录；追踪；掌握…的动态",
+    "example": "Check-in calendars help learners keep track of study streaks.",
+    "exampleCn": "打卡日历帮助学习者记录连续学习的进度。"
+  }
+]

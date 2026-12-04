@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d4-01",
+    "word": "adopt",
+    "phonetic": "/əˈdɒpt/",
+    "pos": "v.",
+    "meaning": "采用；采纳；收养",
+    "example": "Many supermarkets have adopted paper bags to replace plastic.",
+    "exampleCn": "许多超市已采用纸袋替代塑料袋。"
+  },
+  {
+    "id": "c4-d4-02",
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "pos": "v.",
+    "meaning": "适应；改编；调整",
+    "example": "Freshmen quickly adapt to living independently on campus.",
+    "exampleCn": "大一新生很快就能适应校园独立生活。"
+  },
+  {
+    "id": "c4-d4-03",
+    "word": "adjust",
+    "phonetic": "/əˈdʒʌst/",
+    "pos": "v.",
+    "meaning": "调整；调节；适应",
+    "example": "You can adjust screen brightness to protect your eyes at night.",
+    "exampleCn": "夜间可以调节屏幕亮度来保护眼睛。"
+  },
+  {
+    "id": "c4-d4-04",
+    "word": "apply",
+    "phonetic": "/əˈplaɪ/",
+    "pos": "v.",
+    "meaning": "申请；应用；涂抹",
+    "example": "Students apply classroom theories during summer internships.",
+    "exampleCn": "学生在暑期实习中应用课堂所学的理论。"
+  },
+  {
+    "id": "c4-d4-05",
+    "word": "conduct",
+    "phonetic": "/kənˈdʌkt/",
+    "pos": "v./n.",
+    "meaning": "实施；进行；行为",
+    "example": "Researchers conducted a nationwide survey on reading habits.",
+    "exampleCn": "研究人员进行了一项全国性的阅读习惯调查。"
+  },
+  {
+    "id": "c4-d4-06",
+    "word": "perform",
+    "phonetic": "/pəˈfɔːm/",
+    "pos": "v.",
+    "meaning": "执行；履行；表演；表现",
+    "example": "Athletes perform better after a full night of restful sleep.",
+    "exampleCn": "运动员在一整晚充分睡眠后表现更好。"
+  },
+  {
+    "id": "c4-d4-07",
+    "word": "accomplish",
+    "phonetic": "/əˈkʌmplɪʃ/",
+    "pos": "v.",
+    "meaning": "完成；实现；达到",
+    "example": "Teamwork allows us to accomplish goals faster than working alone.",
+    "exampleCn": "团队合作让我们比单打独斗更快实现目标。"
+  },
+  {
+    "id": "c4-d4-08",
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "pos": "v.",
+    "meaning": "实现；取得；达到",
+    "example": "Steady daily effort helps learners achieve high CET scores.",
+    "exampleCn": "每天稳步努力有助于学习者取得四六级高分。"
+  },
+  {
+    "id": "c4-d4-09",
+    "word": "fulfill",
+    "phonetic": "/fʊlˈfɪl/",
+    "pos": "v.",
+    "meaning": "履行；实现；满足",
+    "example": "Companies must fulfill warranty promises made to customers.",
+    "exampleCn": "企业必须履行对客户作出的保修承诺。"
+  },
+  {
+    "id": "c4-d4-10",
+    "word": "overcome",
+    "phonetic": "/ˌəʊvəˈkʌm/",
+    "pos": "v.",
+    "meaning": "克服；战胜；解决",
+    "example": "Practice speeches in front of friends to overcome stage fright.",
+    "exampleCn": "在朋友面前练习演讲有助于克服怯场。"
+  },
+  {
+    "id": "c4-d4-11",
+    "word": "tackle",
+    "phonetic": "/ˈtækl/",
+    "pos": "v.",
+    "meaning": "处理；应对；解决（难题）",
+    "example": "Cities are working together to tackle regional air pollution.",
+    "exampleCn": "各城市正在携手应对区域空气污染问题。"
+  },
+  {
+    "id": "c4-d4-12",
+    "word": "resolve",
+    "phonetic": "/rɪˈzɒlv/",
+    "pos": "v./n.",
+    "meaning": "解决；决定；决心",
+    "example": "Open dialogue is the best way to resolve roommate misunderstandings.",
+    "exampleCn": "坦诚沟通是化解室友误会的最佳方式。"
+  },
+  {
+    "id": "c4-d4-13",
+    "word": "address",
+    "phonetic": "/əˈdres/",
+    "pos": "v./n.",
+    "meaning": "解决；处理；演讲；地址",
+    "example": "The new policy aims to address the shortage of campus dorms.",
+    "exampleCn": "新政策旨在解决校园宿舍短缺问题。"
+  },
+  {
+    "id": "c4-d4-14",
+    "word": "handle",
+    "phonetic": "/ˈhændl/",
+    "pos": "v./n.",
+    "meaning": "处理；应付；把手",
+    "example": "Customer support staff are trained to handle urgent inquiries.",
+    "exampleCn": "客服人员接受过处理紧急咨询的培训。"
+  },
+  {
+    "id": "c4-d4-15",
+    "word": "eliminate",
+    "phonetic": "/ɪˈlɪmɪneɪt/",
+    "pos": "v.",
+    "meaning": "消除；淘汰；根除",
+    "example": "Careful proofreading helps eliminate careless spelling errors.",
+    "exampleCn": "仔细校对有助于消除粗心的拼写错误。"
+  },
+  {
+    "id": "c4-d4-16",
+    "word": "remove",
+    "phonetic": "/rɪˈmuːv/",
+    "pos": "v.",
+    "meaning": "移除；去除；免职",
+    "example": "Volunteers gathered on Saturday to remove litter from the beach.",
+    "exampleCn": "志愿者周六聚集起来清理海滩上的垃圾。"
+  },
+  {
+    "id": "c4-d4-17",
+    "word": "replace",
+    "phonetic": "/rɪˈpleɪs/",
+    "pos": "v.",
+    "meaning": "取代；替换；更换",
+    "example": "Electronic tickets have largely replaced paper boarding passes.",
+    "exampleCn": "电子客票已在很大程度上取代了纸质登机牌。"
+  },
+  {
+    "id": "c4-d4-18",
+    "word": "substitute",
+    "phonetic": "/ˈsʌbstɪtjuːt/",
+    "pos": "n./v.",
+    "meaning": "代替品；替代；用…代替",
+    "example": "Honey can serve as a natural substitute for refined sugar.",
+    "exampleCn": "蜂蜜可以作为精制糖的天然替代品。"
+  },
+  {
+    "id": "c4-d4-19",
+    "word": "establish",
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "pos": "v.",
+    "meaning": "建立；设立；确立",
+    "example": "It helps to establish a regular study routine early in the term.",
+    "exampleCn": "在学期初建立规律的学习习惯很有帮助。"
+  },
+  {
+    "id": "c4-d4-20",
+    "word": "organize",
+    "phonetic": "/ˈɔːɡənaɪz/",
+    "pos": "v.",
+    "meaning": "组织；筹备；整理",
+    "example": "Digital folders make it easy to organize lecture handouts.",
+    "exampleCn": "电子文件夹让整理课堂讲义变得很容易。"
+  },
+  {
+    "id": "c4-d4-21",
+    "word": "participate",
+    "phonetic": "/pɑːˈtɪsɪpeɪt/",
+    "pos": "v.",
+    "meaning": "参加；参与",
+    "example": "Over two hundred students participated in the English speech contest.",
+    "exampleCn": "超过两百名学生参加了这次英语演讲比赛。"
+  },
+  {
+    "id": "c4-d4-22",
+    "word": "engage",
+    "phonetic": "/ɪnˈɡeɪdʒ/",
+    "pos": "v.",
+    "meaning": "参与；吸引；从事",
+    "example": "Interactive quizzes engage students far more than passive lectures.",
+    "exampleCn": "互动小测验比被动听课更能吸引学生投入。"
+  },
+  {
+    "id": "c4-d4-23",
+    "word": "cooperate",
+    "phonetic": "/kəʊˈɒpəreɪt/",
+    "pos": "v.",
+    "meaning": "合作；配合；协作",
+    "example": "Neighboring towns cooperated to build a shared water treatment plant.",
+    "exampleCn": "相邻城镇合作建造了一座共享污水处理厂。"
+  },
+  {
+    "id": "c4-d4-24",
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "pos": "v.",
+    "meaning": "贡献；捐助；促成",
+    "example": "Every member contributed fresh ideas to the group presentation.",
+    "exampleCn": "每位成员都为小组展示贡献了新想法。"
+  },
+  {
+    "id": "c4-d4-25",
+    "word": "distribute",
+    "phonetic": "/dɪˈstrɪbjuːt/",
+    "pos": "v.",
+    "meaning": "分发；分配；分销",
+    "example": "Community centers distributed warm coats before the cold wave hit.",
+    "exampleCn": "寒潮来袭前，社区中心分发了保暖外套。"
+  },
+  {
+    "id": "c4-d4-26",
+    "word": "deliver",
+    "phonetic": "/dɪˈlɪvə(r)/",
+    "pos": "v.",
+    "meaning": "投递；发表（演讲）；兑现",
+    "example": "Drones can deliver medical supplies to mountain villages quickly.",
+    "exampleCn": "无人机可以迅速向偏远山村投递医疗物资。"
+  },
+  {
+    "id": "c4-d4-27",
+    "word": "provide",
+    "phonetic": "/prəˈvaɪd/",
+    "pos": "v.",
+    "meaning": "提供；供应；给予",
+    "example": "Campus career centers provide free resume review sessions.",
+    "exampleCn": "校园就业中心提供免费的简历修改指导。"
+  },
+  {
+    "id": "c4-d4-28",
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "pos": "v./n.",
+    "meaning": "供应；供给；补给品",
+    "example": "Local farms supply fresh vegetables to school cafeterias daily.",
+    "exampleCn": "当地农场每天向学校食堂供应新鲜蔬菜。"
+  },
+  {
+    "id": "c4-d4-29",
+    "word": "preserve",
+    "phonetic": "/prɪˈzɜːv/",
+    "pos": "v.",
+    "meaning": "保护；保存；维护",
+    "example": "Museums digitize ancient manuscripts to preserve cultural heritage.",
+    "exampleCn": "博物馆将古籍数字化以保护文化遗产。"
+  },
+  {
+    "id": "c4-d4-30",
+    "word": "protect",
+    "phonetic": "/prəˈtekt/",
+    "pos": "v.",
+    "meaning": "保护；防护",
+    "example": "Strong passwords protect personal accounts from online theft.",
+    "exampleCn": "强密码能保护个人账户免遭网络盗窃。"
+  },
+  {
+    "id": "c4-d4-31",
+    "word": "defend",
+    "phonetic": "/dɪˈfend/",
+    "pos": "v.",
+    "meaning": "保卫；辩护；防守",
+    "example": "Graduate students must defend their thesis before a faculty panel.",
+    "exampleCn": "研究生必须在学院评审组面前进行论文答辩。"
+  },
+  {
+    "id": "c4-d4-32",
+    "word": "rescue",
+    "phonetic": "/ˈreskjuː/",
+    "pos": "v./n.",
+    "meaning": "营救；救援",
+    "example": "Firefighters worked through the night to rescue stranded hikers.",
+    "exampleCn": "消防员彻夜奋战以营救被困的徒步者。"
+  },
+  {
+    "id": "c4-d4-33",
+    "word": "assist",
+    "phonetic": "/əˈsɪst/",
+    "pos": "v.",
+    "meaning": "协助；帮助；援助",
+    "example": "Senior students volunteered to assist freshmen with course selection.",
+    "exampleCn": "高年级学生志愿协助新生选课。"
+  },
+  {
+    "id": "c4-d4-34",
+    "word": "encourage",
+    "phonetic": "/ɪnˈkʌrɪdʒ/",
+    "pos": "v.",
+    "meaning": "鼓励；激励；促进",
+    "example": "Cashback rewards encourage shoppers to bring reusable bags.",
+    "exampleCn": "返现奖励鼓励购物者自带环保袋。"
+  },
+  {
+    "id": "c4-d4-35",
+    "word": "inspire",
+    "phonetic": "/ɪnˈspaɪə(r)/",
+    "pos": "v.",
+    "meaning": "鼓舞；激发；赋予灵感",
+    "example": "Space exploration stories inspire many teenagers to study physics.",
+    "exampleCn": "太空探索故事激励了许多青少年学习物理。"
+  },
+  {
+    "id": "c4-d4-36",
+    "word": "motivate",
+    "phonetic": "/ˈməʊtɪveɪt/",
+    "pos": "v.",
+    "meaning": "激励；激发…的积极性",
+    "example": "Clear progress bars motivate learners to finish daily word targets.",
+    "exampleCn": "清晰的进度条能激励学习者完成每日背词目标。"
+  },
+  {
+    "id": "c4-d4-37",
+    "word": "guide",
+    "phonetic": "/ɡaɪd/",
+    "pos": "v./n.",
+    "meaning": "引导；指导；指南",
+    "example": "Audio tours guide visitors through the art gallery at their own pace.",
+    "exampleCn": "语音导览引导游客按自己的节奏参观美术馆。"
+  },
+  {
+    "id": "c4-d4-38",
+    "word": "instruct",
+    "phonetic": "/ɪnˈstrʌkt/",
+    "pos": "v.",
+    "meaning": "指导；讲授；指示",
+    "example": "Lab assistants instructed students to wear safety goggles.",
+    "exampleCn": "实验助教指示学生佩戴护目镜。"
+  },
+  {
+    "id": "c4-d4-39",
+    "word": "regulate",
+    "phonetic": "/ˈreɡjuleɪt/",
+    "pos": "v.",
+    "meaning": "监管；调节；控制",
+    "example": "New laws regulate how apps collect and store user data.",
+    "exampleCn": "新法律监管应用程序如何收集和存储用户数据。"
+  },
+  {
+    "id": "c4-d4-40",
+    "word": "monitor",
+    "phonetic": "/ˈmɒnɪtə(r)/",
+    "pos": "v./n.",
+    "meaning": "监测；监控；班长；显示器",
+    "example": "Smartwatches can monitor heart rate during aerobic workouts.",
+    "exampleCn": "智能手表可以在有氧运动期间监测心率。"
+  },
+  {
+    "id": "c4-d4-41",
+    "word": "inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "pos": "v.",
+    "meaning": "检查；视察；审视",
+    "example": "Technicians inspect subway tracks every night after service ends.",
+    "exampleCn": "技术人员每晚在地铁停运后检查轨道。"
+  },
+  {
+    "id": "c4-d4-42",
+    "word": "examine",
+    "phonetic": "/ɪɡˈzæmɪn/",
+    "pos": "v.",
+    "meaning": "检查；调查；测验",
+    "example": "The study examines how background noise affects reading speed.",
+    "exampleCn": "这项研究调查了背景噪音如何影响阅读速度。"
+  },
+  {
+    "id": "c4-d4-43",
+    "word": "investigate",
+    "phonetic": "/ɪnˈvestɪɡeɪt/",
+    "pos": "v.",
+    "meaning": "调查；研究；侦查",
+    "example": "Journalists spent months investigating food waste in supermarkets.",
+    "exampleCn": "记者花了数月时间调查超市里的食物浪费情况。"
+  },
+  {
+    "id": "c4-d4-44",
+    "word": "explore",
+    "phonetic": "/ɪkˈsplɔː(r)/",
+    "pos": "v.",
+    "meaning": "探索；探究；勘探",
+    "example": "Elective courses allow freshmen to explore unfamiliar subjects.",
+    "exampleCn": "选修课让大一新生能够探索陌生的学科领域。"
+  },
+  {
+    "id": "c4-d4-45",
+    "word": "measure",
+    "phonetic": "/ˈmeʒə(r)/",
+    "pos": "n./v.",
+    "meaning": "措施；衡量；测量",
+    "example": "Test scores alone cannot measure a person's creative ability.",
+    "exampleCn": "仅凭考试分数无法衡量一个人的创造能力。"
+  },
+  {
+    "id": "c4-d4-46",
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "pos": "n./v.",
+    "meaning": "方法；途径；接近",
+    "example": "Learning words in context is a smarter approach than rote lists.",
+    "exampleCn": "结合语境记单词是比死记词表更聪明的方法。"
+  },
+  {
+    "id": "c4-d4-47",
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "pos": "n.",
+    "meaning": "策略；战略；计策",
+    "example": "Skimming topic sentences first is a useful reading strategy.",
+    "exampleCn": "先略读主题句是一种实用的阅读策略。"
+  },
+  {
+    "id": "c4-d4-48",
+    "word": "solution",
+    "phonetic": "/səˈluːʃn/",
+    "pos": "n.",
+    "meaning": "解决方案；解答；溶液",
+    "example": "Shared bike parking zones offered a neat solution to sidewalk clutter.",
+    "exampleCn": "共享单车停放区为解决人行道杂乱提供了整洁的方案。"
+  },
+  {
+    "id": "c4-d4-49",
+    "word": "attempt",
+    "phonetic": "/əˈtempt/",
+    "pos": "v./n.",
+    "meaning": "尝试；企图；努力",
+    "example": "She passed the driving test on her very first attempt.",
+    "exampleCn": "她第一次尝试就通过了驾照考试。"
+  },
+  {
+    "id": "c4-d4-50",
+    "word": "strive",
+    "phonetic": "/straɪv/",
+    "pos": "v.",
+    "meaning": "努力；奋斗；力求",
+    "example": "Engineers strive to make electric batteries lighter and safer.",
+    "exampleCn": "工程师们努力让电池变得更轻便、更安全。"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d2-01",
+    "word": "attitude",
+    "phonetic": "/ˈætɪtjuːd/",
+    "pos": "n.",
+    "meaning": "态度；看法；姿势",
+    "example": "A positive attitude helps students handle academic pressure calmly.",
+    "exampleCn": "积极的态度有助于学生冷静应对学业压力。"
+  },
+  {
+    "id": "c4-d2-02",
+    "word": "opinion",
+    "phonetic": "/əˈpɪnjən/",
+    "pos": "n.",
+    "meaning": "意见；观点；看法",
+    "example": "Everyone is welcome to share an honest opinion at the meeting.",
+    "exampleCn": "欢迎大家在会上分享坦诚的意见。"
+  },
+  {
+    "id": "c4-d2-03",
+    "word": "perspective",
+    "phonetic": "/pəˈspektɪv/",
+    "pos": "n.",
+    "meaning": "视角；观点；透视法",
+    "example": "Travel broadens our perspective on how different cultures live.",
+    "exampleCn": "旅行拓宽了我们对不同文化生活方式的视角。"
+  },
+  {
+    "id": "c4-d2-04",
+    "word": "viewpoint",
+    "phonetic": "/ˈvjuːpɔɪnt/",
+    "pos": "n.",
+    "meaning": "观点；看法；立场",
+    "example": "The debate invited speakers from contrasting viewpoints.",
+    "exampleCn": "这场辩论邀请了持不同观点的演讲者。"
+  },
+  {
+    "id": "c4-d2-05",
+    "word": "argument",
+    "phonetic": "/ˈɑːɡjumənt/",
+    "pos": "n.",
+    "meaning": "论点；争论；论据",
+    "example": "She supported her argument with clear survey statistics.",
+    "exampleCn": "她用清晰的调查统计数据支持了自己的论点。"
+  },
+  {
+    "id": "c4-d2-06",
+    "word": "evidence",
+    "phonetic": "/ˈevɪdəns/",
+    "pos": "n.",
+    "meaning": "证据；证明；迹象",
+    "example": "Scientific claims should always be backed by solid evidence.",
+    "exampleCn": "科学主张应当始终有确凿的证据支持。"
+  },
+  {
+    "id": "c4-d2-07",
+    "word": "proof",
+    "phonetic": "/pruːf/",
+    "pos": "n.",
+    "meaning": "证明；证据；校样",
+    "example": "The lab results provided clear proof that the filter worked.",
+    "exampleCn": "实验室结果提供了清晰的证明，表明该过滤器有效。"
+  },
+  {
+    "id": "c4-d2-08",
+    "word": "reason",
+    "phonetic": "/ˈriːzn/",
+    "pos": "n./v.",
+    "meaning": "原因；理性；推理",
+    "example": "Cost is the main reason many commuters choose public transit.",
+    "exampleCn": "成本是许多通勤者选择公共交通的主要原因。"
+  },
+  {
+    "id": "c4-d2-09",
+    "word": "logic",
+    "phonetic": "/ˈlɒdʒɪk/",
+    "pos": "n.",
+    "meaning": "逻辑；逻辑学；道理",
+    "example": "Check the logic of your essay outline before writing the draft.",
+    "exampleCn": "写初稿前先检查一下文章提纲的逻辑。"
+  },
+  {
+    "id": "c4-d2-10",
+    "word": "conclusion",
+    "phonetic": "/kənˈkluːʒn/",
+    "pos": "n.",
+    "meaning": "结论；推论；结束",
+    "example": "Avoid jumping to a conclusion before reading the full report.",
+    "exampleCn": "在阅读完整报告之前，避免仓促下结论。"
+  },
+  {
+    "id": "c4-d2-11",
+    "word": "assume",
+    "phonetic": "/əˈsjuːm/",
+    "pos": "v.",
+    "meaning": "假定；假设；承担",
+    "example": "Do not assume that expensive products are always higher quality.",
+    "exampleCn": "不要以为昂贵的产品质量就一定更好。"
+  },
+  {
+    "id": "c4-d2-12",
+    "word": "claim",
+    "phonetic": "/kleɪm/",
+    "pos": "v./n.",
+    "meaning": "声称；宣称；索赔",
+    "example": "Several advertisements claim instant results without real testing.",
+    "exampleCn": "一些广告在没有实际测试的情况下就声称立竿见影。"
+  },
+  {
+    "id": "c4-d2-13",
+    "word": "argue",
+    "phonetic": "/ˈɑːɡjuː/",
+    "pos": "v.",
+    "meaning": "论证；主张；争论",
+    "example": "Some educators argue that handwriting improves memory retention.",
+    "exampleCn": "一些教育工作者认为手写有助于提高记忆保持率。"
+  },
+  {
+    "id": "c4-d2-14",
+    "word": "oppose",
+    "phonetic": "/əˈpəʊz/",
+    "pos": "v.",
+    "meaning": "反对；抵制；对抗",
+    "example": "Local residents strongly opposed closing the neighborhood clinic.",
+    "exampleCn": "当地居民强烈反对关闭社区诊所。"
+  },
+  {
+    "id": "c4-d2-15",
+    "word": "approve",
+    "phonetic": "/əˈpruːv/",
+    "pos": "v.",
+    "meaning": "赞成；批准；认可",
+    "example": "The city council voted to approve funding for two new parks.",
+    "exampleCn": "市议会投票批准了两座新公园的建设资金。"
+  },
+  {
+    "id": "c4-d2-16",
+    "word": "reject",
+    "phonetic": "/rɪˈdʒekt/",
+    "pos": "v.",
+    "meaning": "拒绝；驳回；排斥",
+    "example": "The committee decided to reject the proposal due to high costs.",
+    "exampleCn": "委员会因成本过高决定驳回该提案。"
+  },
+  {
+    "id": "c4-d2-17",
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "pos": "v.",
+    "meaning": "接受；承认；认可",
+    "example": "Learning to accept constructive feedback helps us grow faster.",
+    "exampleCn": "学会接受建设性的反馈有助于我们更快成长。"
+  },
+  {
+    "id": "c4-d2-18",
+    "word": "doubt",
+    "phonetic": "/daʊt/",
+    "pos": "n./v.",
+    "meaning": "怀疑；疑虑；不信",
+    "example": "Few experts doubt the value of early reading habits.",
+    "exampleCn": "很少有专家怀疑早期阅读习惯的价值。"
+  },
+  {
+    "id": "c4-d2-19",
+    "word": "suspect",
+    "phonetic": "/səˈspekt/",
+    "pos": "v./n.",
+    "meaning": "怀疑；猜想；嫌疑人",
+    "example": "Inspectors suspect that heavy rain caused the power outage.",
+    "exampleCn": "检查人员怀疑是大雨导致了停电。"
+  },
+  {
+    "id": "c4-d2-20",
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːm/",
+    "pos": "v.",
+    "meaning": "确认；证实；批准",
+    "example": "Please check your email to confirm your exam registration.",
+    "exampleCn": "请查收邮件以确认您的考试报名。"
+  },
+  {
+    "id": "c4-d2-21",
+    "word": "deny",
+    "phonetic": "/dɪˈnaɪ/",
+    "pos": "v.",
+    "meaning": "否认；拒绝给予",
+    "example": "The spokesperson did not deny that delays had occurred.",
+    "exampleCn": "发言人并未否认确实发生了延误。"
+  },
+  {
+    "id": "c4-d2-22",
+    "word": "admit",
+    "phonetic": "/ədˈmɪt/",
+    "pos": "v.",
+    "meaning": "承认；准许进入；容纳",
+    "example": "She was honest enough to admit making a calculation mistake.",
+    "exampleCn": "她坦诚地承认自己犯了一个计算错误。"
+  },
+  {
+    "id": "c4-d2-23",
+    "word": "insist",
+    "phonetic": "/ɪnˈsɪst/",
+    "pos": "v.",
+    "meaning": "坚持；坚决认为",
+    "example": "The coach insisted on warming up properly before every match.",
+    "exampleCn": "教练坚持要求每场比赛前都要充分热身。"
+  },
+  {
+    "id": "c4-d2-24",
+    "word": "persuade",
+    "phonetic": "/pəˈsweɪd/",
+    "pos": "v.",
+    "meaning": "说服；劝说",
+    "example": "Clear data helped persuade the team to try the new workflow.",
+    "exampleCn": "清晰的数据帮助说服团队尝试新的工作流程。"
+  },
+  {
+    "id": "c4-d2-25",
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "pos": "v.",
+    "meaning": "使确信；使信服；说服",
+    "example": "One live demonstration was enough to convince the skeptical buyers.",
+    "exampleCn": "一次现场演示就足以让持怀疑态度的买家信服。"
+  },
+  {
+    "id": "c4-d2-26",
+    "word": "criticize",
+    "phonetic": "/ˈkrɪtɪsaɪz/",
+    "pos": "v.",
+    "meaning": "批评；评论；指责",
+    "example": "Articles often criticize fast fashion for generating textile waste.",
+    "exampleCn": "文章经常批评快时尚产生了大量纺织垃圾。"
+  },
+  {
+    "id": "c4-d2-27",
+    "word": "praise",
+    "phonetic": "/preɪz/",
+    "pos": "v./n.",
+    "meaning": "赞扬；称赞；表扬",
+    "example": "Parents should praise effort rather than only final test scores.",
+    "exampleCn": "家长应当表扬努力过程，而不仅仅是最终考试成绩。"
+  },
+  {
+    "id": "c4-d2-28",
+    "word": "optimistic",
+    "phonetic": "/ˌɒptɪˈmɪstɪk/",
+    "pos": "adj.",
+    "meaning": "乐观的；乐观主义的",
+    "example": "Graduates feel optimistic about job openings in green industries.",
+    "exampleCn": "毕业生对绿色产业的就业机会感到乐观。"
+  },
+  {
+    "id": "c4-d2-29",
+    "word": "pessimistic",
+    "phonetic": "/ˌpesɪˈmɪstɪk/",
+    "pos": "adj.",
+    "meaning": "悲观的；悲观主义的",
+    "example": "Being overly pessimistic can stop people from trying new ideas.",
+    "exampleCn": "过于悲观会阻止人们尝试新想法。"
+  },
+  {
+    "id": "c4-d2-30",
+    "word": "neutral",
+    "phonetic": "/ˈnjuːtrəl/",
+    "pos": "adj.",
+    "meaning": "中立的；中性的；不偏不倚的",
+    "example": "News anchors are expected to maintain a neutral tone on air.",
+    "exampleCn": "新闻主播在播报时应保持中立的语气。"
+  },
+  {
+    "id": "c4-d2-31",
+    "word": "positive",
+    "phonetic": "/ˈpɒzətɪv/",
+    "pos": "adj.",
+    "meaning": "积极的；肯定的；正面的",
+    "example": "Short afternoon walks have a positive effect on creativity.",
+    "exampleCn": "下午短暂散步对创造力有积极影响。"
+  },
+  {
+    "id": "c4-d2-32",
+    "word": "negative",
+    "phonetic": "/ˈneɡətɪv/",
+    "pos": "adj.",
+    "meaning": "消极的；负面的；否定的",
+    "example": "Late-night caffeine can have a negative impact on deep sleep.",
+    "exampleCn": "深夜摄入咖啡因会对深度睡眠产生负面影响。"
+  },
+  {
+    "id": "c4-d2-33",
+    "word": "reasonable",
+    "phonetic": "/ˈriːznəbl/",
+    "pos": "adj.",
+    "meaning": "合理的；公道的；通情达理的",
+    "example": "The bookstore offers textbooks at a reasonable student discount.",
+    "exampleCn": "这家书店以合理的学生折扣出售教科书。"
+  },
+  {
+    "id": "c4-d2-34",
+    "word": "logical",
+    "phonetic": "/ˈlɒdʒɪkl/",
+    "pos": "adj.",
+    "meaning": "合乎逻辑的；合理的",
+    "example": "Switching to reusable bottles is a logical step to cut plastic waste.",
+    "exampleCn": "改用可重复使用的水瓶是减少塑料垃圾的合理一步。"
+  },
+  {
+    "id": "c4-d2-35",
+    "word": "obvious",
+    "phonetic": "/ˈɒbviəs/",
+    "pos": "adj.",
+    "meaning": "明显的；显而易见的",
+    "example": "The benefits of regular reading are obvious in writing fluency.",
+    "exampleCn": "经常阅读的好处明显体现在写作流畅度上。"
+  },
+  {
+    "id": "c4-d2-36",
+    "word": "apparent",
+    "phonetic": "/əˈpærənt/",
+    "pos": "adj.",
+    "meaning": "显而易见的；表面上的",
+    "example": "It soon became apparent that the room needed better lighting.",
+    "exampleCn": "很快就可以看出这个房间需要更好的照明。"
+  },
+  {
+    "id": "c4-d2-37",
+    "word": "convincing",
+    "phonetic": "/kənˈvɪnsɪŋ/",
+    "pos": "adj.",
+    "meaning": "令人信服的；有说服力的",
+    "example": "The speaker presented a convincing case for urban bike sharing.",
+    "exampleCn": "演讲者为城市共享单车提出了令人信服的论据。"
+  },
+  {
+    "id": "c4-d2-38",
+    "word": "valid",
+    "phonetic": "/ˈvælɪd/",
+    "pos": "adj.",
+    "meaning": "有效的；有根据的；正当的",
+    "example": "Students raised valid questions about the updated exam schedule.",
+    "exampleCn": "学生们对更新后的考试时间表提出了合理的问题。"
+  },
+  {
+    "id": "c4-d2-39",
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "pos": "adj.",
+    "meaning": "准确的；精确的",
+    "example": "Weather apps rely on accurate satellite data for daily forecasts.",
+    "exampleCn": "天气应用依靠准确的卫星数据进行每日预报。"
+  },
+  {
+    "id": "c4-d2-40",
+    "word": "consistent",
+    "phonetic": "/kənˈsɪstənt/",
+    "pos": "adj.",
+    "meaning": "一致的；始终如一的；稳定的",
+    "example": "Consistent daily review beats cramming the night before an exam.",
+    "exampleCn": "每天坚持复习胜过考前临时抱佛脚。"
+  },
+  {
+    "id": "c4-d2-41",
+    "word": "compare",
+    "phonetic": "/kəmˈpeə(r)/",
+    "pos": "v.",
+    "meaning": "比较；对比；比作",
+    "example": "Consumers often compare online reviews before booking hotels.",
+    "exampleCn": "消费者在预订酒店前常常会比较在线评价。"
+  },
+  {
+    "id": "c4-d2-42",
+    "word": "contrast",
+    "phonetic": "/ˈkɒntrɑːst/",
+    "pos": "n./v.",
+    "meaning": "对比；对照；形成对比",
+    "example": "The essay contrasts rural tranquility with busy city life.",
+    "exampleCn": "这篇文章将乡村的宁静与繁忙的城市生活进行了对比。"
+  },
+  {
+    "id": "c4-d2-43",
+    "word": "distinguish",
+    "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+    "pos": "v.",
+    "meaning": "区分；辨别；使杰出",
+    "example": "Media literacy helps readers distinguish facts from personal opinions.",
+    "exampleCn": "媒体素养帮助读者区分事实与个人观点。"
+  },
+  {
+    "id": "c4-d2-44",
+    "word": "identify",
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "pos": "v.",
+    "meaning": "识别；认出；确定",
+    "example": "Practice tests help students identify weak areas early.",
+    "exampleCn": "模拟测试帮助学生尽早发现薄弱环节。"
+  },
+  {
+    "id": "c4-d2-45",
+    "word": "analyze",
+    "phonetic": "/ˈænəlaɪz/",
+    "pos": "v.",
+    "meaning": "分析；解析；分解",
+    "example": "Economists analyze household spending to track consumer confidence.",
+    "exampleCn": "经济学家分析家庭支出以追踪消费者信心。"
+  },
+  {
+    "id": "c4-d2-46",
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæljueɪt/",
+    "pos": "v.",
+    "meaning": "评价；评估；估值",
+    "example": "Universities evaluate applicants on both grades and community work.",
+    "exampleCn": "大学从成绩和社区服务两方面评估申请者。"
+  },
+  {
+    "id": "c4-d2-47",
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "pos": "v.",
+    "meaning": "评估；评定；估价",
+    "example": "Engineers inspected the bridge to assess any storm damage.",
+    "exampleCn": "工程师检查了桥梁以评估风暴造成的损失。"
+  },
+  {
+    "id": "c4-d2-48",
+    "word": "indicate",
+    "phonetic": "/ˈɪndɪkeɪt/",
+    "pos": "v.",
+    "meaning": "表明；指出；暗示",
+    "example": "Early surveys indicate strong interest in evening language classes.",
+    "exampleCn": "早期调查表明人们对晚间语言课程有浓厚兴趣。"
+  },
+  {
+    "id": "c4-d2-49",
+    "word": "demonstrate",
+    "phonetic": "/ˈdemənstreɪt/",
+    "pos": "v.",
+    "meaning": "证明；演示；示范",
+    "example": "Experiments clearly demonstrate how sunlight powers solar cells.",
+    "exampleCn": "实验清楚地演示了阳光如何为太阳能电池供电。"
+  },
+  {
+    "id": "c4-d2-50",
+    "word": "emphasize",
+    "phonetic": "/ˈemfəsaɪz/",
+    "pos": "v.",
+    "meaning": "强调；着重；突出",
+    "example": "Instructors emphasize clear examples when explaining abstract rules.",
+    "exampleCn": "教师在解释抽象规则时强调使用清晰的例子。"
+  }
+]

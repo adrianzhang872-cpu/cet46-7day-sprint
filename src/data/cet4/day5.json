@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d5-01",
+    "word": "economy",
+    "phonetic": "/ɪˈkɒnəmi/",
+    "pos": "n.",
+    "meaning": "经济；节约；经济体",
+    "example": "Tourism is a major pillar of the island's local economy.",
+    "exampleCn": "旅游业是该岛地方经济的重要支柱。"
+  },
+  {
+    "id": "c4-d5-02",
+    "word": "finance",
+    "phonetic": "/ˈfaɪnæns/",
+    "pos": "n./v.",
+    "meaning": "金融；财政；提供资金",
+    "example": "College seniors attended a workshop on personal finance.",
+    "exampleCn": "大四学生参加了一场个人理财讲座。"
+  },
+  {
+    "id": "c4-d5-03",
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "pos": "n./v.",
+    "meaning": "预算；做预算；平价的",
+    "example": "Tracking daily expenses helps students stick to a monthly budget.",
+    "exampleCn": "记录日常开支有助于学生遵守月度预算。"
+  },
+  {
+    "id": "c4-d5-04",
+    "word": "profit",
+    "phonetic": "/ˈprɒfɪt/",
+    "pos": "n./v.",
+    "meaning": "利润；收益；获益",
+    "example": "The bakery donated ten percent of its weekend profit to charity.",
+    "exampleCn": "这家面包店将周末利润的百分之十捐给了慈善机构。"
+  },
+  {
+    "id": "c4-d5-05",
+    "word": "income",
+    "phonetic": "/ˈɪnkʌm/",
+    "pos": "n.",
+    "meaning": "收入；收益；所得",
+    "example": "Writing online tutorials gives her a steady side income.",
+    "exampleCn": "撰写在线教程为她提供了稳定的副业收入。"
+  },
+  {
+    "id": "c4-d5-06",
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "pos": "n.",
+    "meaning": "费用；开支；代价",
+    "example": "Rent is usually the biggest monthly expense for young graduates.",
+    "exampleCn": "房租通常是年轻毕业生每月最大的开支。"
+  },
+  {
+    "id": "c4-d5-07",
+    "word": "invest",
+    "phonetic": "/ɪnˈvest/",
+    "pos": "v.",
+    "meaning": "投资；投入（时间、精力）",
+    "example": "Smart companies invest heavily in employee skill training.",
+    "exampleCn": "明智的企业大力投资于员工技能培训。"
+  },
+  {
+    "id": "c4-d5-08",
+    "word": "consume",
+    "phonetic": "/kənˈsjuːm/",
+    "pos": "v.",
+    "meaning": "消耗；消费；吃喝",
+    "example": "Modern refrigerators consume far less electricity than older models.",
+    "exampleCn": "现代冰箱比旧款型号耗电少得多。"
+  },
+  {
+    "id": "c4-d5-09",
+    "word": "consumer",
+    "phonetic": "/kənˈsjuːmə(r)/",
+    "pos": "n.",
+    "meaning": "消费者；用户；顾客",
+    "example": "Clear return policies build long-term consumer trust.",
+    "exampleCn": "清晰的退货政策能建立长期的消费者信任。"
+  },
+  {
+    "id": "c4-d5-10",
+    "word": "purchase",
+    "phonetic": "/ˈpɜːtʃəs/",
+    "pos": "v./n.",
+    "meaning": "购买；采购；所购之物",
+    "example": "Students can purchase train tickets at half price during breaks.",
+    "exampleCn": "学生在假期可以半价购买火车票。"
+  },
+  {
+    "id": "c4-d5-11",
+    "word": "afford",
+    "phonetic": "/əˈfɔːd/",
+    "pos": "v.",
+    "meaning": "负担得起；买得起；提供",
+    "example": "Public scholarships help more families afford higher education.",
+    "exampleCn": "公共奖学金帮助更多家庭负担高等教育费用。"
+  },
+  {
+    "id": "c4-d5-12",
+    "word": "wealth",
+    "phonetic": "/welθ/",
+    "pos": "n.",
+    "meaning": "财富；财产；大量",
+    "example": "Good health is far more important than material wealth.",
+    "exampleCn": "身体健康远比物质财富更重要。"
+  },
+  {
+    "id": "c4-d5-13",
+    "word": "poverty",
+    "phonetic": "/ˈpɒvəti/",
+    "pos": "n.",
+    "meaning": "贫困；贫穷；缺乏",
+    "example": "Rural e-commerce has lifted thousands of villages out of poverty.",
+    "exampleCn": "农村电商已帮助数千个村庄摆脱贫困。"
+  },
+  {
+    "id": "c4-d5-14",
+    "word": "industry",
+    "phonetic": "/ˈɪndəstri/",
+    "pos": "n.",
+    "meaning": "工业；行业；勤奋",
+    "example": "The animation industry attracts talented illustrators every year.",
+    "exampleCn": "动画行业每年吸引大批有才华的插画师。"
+  },
+  {
+    "id": "c4-d5-15",
+    "word": "enterprise",
+    "phonetic": "/ˈentəpraɪz/",
+    "pos": "n.",
+    "meaning": "企业；事业；进取心",
+    "example": "Small local enterprises create the majority of service jobs.",
+    "exampleCn": "当地小型企业创造了绝大多数服务业岗位。"
+  },
+  {
+    "id": "c4-d5-16",
+    "word": "corporation",
+    "phonetic": "/ˌkɔːpəˈreɪʃn/",
+    "pos": "n.",
+    "meaning": "大公司；企业法人",
+    "example": "Multinational corporations must respect local labor laws.",
+    "exampleCn": "跨国公司必须遵守当地劳动法。"
+  },
+  {
+    "id": "c4-d5-17",
+    "word": "brand",
+    "phonetic": "/brænd/",
+    "pos": "n./v.",
+    "meaning": "品牌；商标；打烙印",
+    "example": "Domestic sports brands have won strong loyalty among Gen Z.",
+    "exampleCn": "国产运动品牌在Z世代中赢得了极高的忠诚度。"
+  },
+  {
+    "id": "c4-d5-18",
+    "word": "retail",
+    "phonetic": "/ˈriːteɪl/",
+    "pos": "n./adj.",
+    "meaning": "零售；零售业的",
+    "example": "Brick-and-mortar retail stores focus on hands-on shopping experiences.",
+    "exampleCn": "线下实体零售店专注于亲身体验式的购物。"
+  },
+  {
+    "id": "c4-d5-19",
+    "word": "export",
+    "phonetic": "/ˈekspɔːt/",
+    "pos": "n./v.",
+    "meaning": "出口；输出；出口商品",
+    "example": "Solar panels and electric cars have become leading exports.",
+    "exampleCn": "太阳能电池板和电动汽车已成为主要出口商品。"
+  },
+  {
+    "id": "c4-d5-20",
+    "word": "import",
+    "phonetic": "/ˈɪmpɔːt/",
+    "pos": "n./v.",
+    "meaning": "进口；输入；进口商品",
+    "example": "Supermarkets import tropical fruits from Southeast Asia year-round.",
+    "exampleCn": "超市常年从东南亚进口热带水果。"
+  },
+  {
+    "id": "c4-d5-21",
+    "word": "career",
+    "phonetic": "/kəˈrɪə(r)/",
+    "pos": "n.",
+    "meaning": "职业生涯；事业；职业",
+    "example": "Choosing a career aligned with your strengths brings satisfaction.",
+    "exampleCn": "选择契合自身优势的职业能带来满足感。"
+  },
+  {
+    "id": "c4-d5-22",
+    "word": "profession",
+    "phonetic": "/prəˈfeʃn/",
+    "pos": "n.",
+    "meaning": "职业；行业；同行",
+    "example": "Nursing is a respected profession that requires patience and skill.",
+    "exampleCn": "护理是一项需要耐心和技能、受人尊敬的职业。"
+  },
+  {
+    "id": "c4-d5-23",
+    "word": "occupation",
+    "phonetic": "/ˌɒkjuˈpeɪʃn/",
+    "pos": "n.",
+    "meaning": "职业；工作；占领",
+    "example": "Please write your current occupation on the registration form.",
+    "exampleCn": "请在登记表上填写您目前的职业。"
+  },
+  {
+    "id": "c4-d5-24",
+    "word": "employ",
+    "phonetic": "/ɪmˈplɔɪ/",
+    "pos": "v.",
+    "meaning": "雇佣；采用；使用",
+    "example": "The software park employs over five thousand young engineers.",
+    "exampleCn": "该软件园雇佣了五千多名年轻工程师。"
+  },
+  {
+    "id": "c4-d5-25",
+    "word": "hire",
+    "phonetic": "/ˈhaɪə(r)/",
+    "pos": "v./n.",
+    "meaning": "聘用；雇佣；租借",
+    "example": "Cafes often hire college students for weekend shifts.",
+    "exampleCn": "咖啡馆经常聘用大学生周末兼职。"
+  },
+  {
+    "id": "c4-d5-26",
+    "word": "resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "pos": "v.",
+    "meaning": "辞职；放弃；顺从",
+    "example": "He decided to resign from his office job to pursue graduate study.",
+    "exampleCn": "他决定辞去办公室工作去攻读研究生。"
+  },
+  {
+    "id": "c4-d5-27",
+    "word": "retire",
+    "phonetic": "/rɪˈtaɪə(r)/",
+    "pos": "v.",
+    "meaning": "退休；退役；退下",
+    "example": "Many professors continue writing books long after they retire.",
+    "exampleCn": "许多教授退休很久之后仍在继续写书。"
+  },
+  {
+    "id": "c4-d5-28",
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "pos": "n.",
+    "meaning": "薪水；月薪；工资",
+    "example": "Job seekers weigh growth opportunities alongside starting salary.",
+    "exampleCn": "求职者在考虑起薪的同时也会权衡成长机会。"
+  },
+  {
+    "id": "c4-d5-29",
+    "word": "wage",
+    "phonetic": "/weɪdʒ/",
+    "pos": "n.",
+    "meaning": "工资；时薪；报酬",
+    "example": "The city raised the minimum hourly wage for part-time workers.",
+    "exampleCn": "该市提高了兼职人员的最低时薪标准。"
+  },
+  {
+    "id": "c4-d5-30",
+    "word": "bonus",
+    "phonetic": "/ˈbəʊnəs/",
+    "pos": "n.",
+    "meaning": "奖金；红利；额外好处",
+    "example": "Free gym membership is a welcome bonus of working on campus.",
+    "exampleCn": "免费健身房会员是在校园工作的一项可喜福利。"
+  },
+  {
+    "id": "c4-d5-31",
+    "word": "colleague",
+    "phonetic": "/ˈkɒliːɡ/",
+    "pos": "n.",
+    "meaning": "同事；同僚",
+    "example": "Helpful colleagues make the first week at a new job much easier.",
+    "exampleCn": "乐于助人的同事让新工作的第一周轻松许多。"
+  },
+  {
+    "id": "c4-d5-32",
+    "word": "client",
+    "phonetic": "/ˈklaɪənt/",
+    "pos": "n.",
+    "meaning": "客户；委托人；当事人",
+    "example": "Designers met with the client to review website color options.",
+    "exampleCn": "设计师与客户会面，审阅网站的配色方案。"
+  },
+  {
+    "id": "c4-d5-33",
+    "word": "contract",
+    "phonetic": "/ˈkɒntrækt/",
+    "pos": "n./v.",
+    "meaning": "合同；契约；收缩；感染",
+    "example": "Read every clause carefully before signing a rental contract.",
+    "exampleCn": "签署租房合同前请仔细阅读每一项条款。"
+  },
+  {
+    "id": "c4-d5-34",
+    "word": "policy",
+    "phonetic": "/ˈpɒləsi/",
+    "pos": "n.",
+    "meaning": "政策；方针；保险单",
+    "example": "The library updated its borrowing policy for summer vacation.",
+    "exampleCn": "图书馆更新了暑假期间的借阅政策。"
+  },
+  {
+    "id": "c4-d5-35",
+    "word": "citizen",
+    "phonetic": "/ˈsɪtɪzn/",
+    "pos": "n.",
+    "meaning": "公民；市民；居民",
+    "example": "Senior citizens ride municipal buses free of charge during off-peak hours.",
+    "exampleCn": "老年市民在非高峰时段可免费乘坐市政公交车。"
+  },
+  {
+    "id": "c4-d5-36",
+    "word": "resident",
+    "phonetic": "/ˈrezɪdənt/",
+    "pos": "n./adj.",
+    "meaning": "居民；住户；常驻的",
+    "example": "Local residents voted to turn the vacant lot into a community garden.",
+    "exampleCn": "当地居民投票决定把这块空地改造成社区花园。"
+  },
+  {
+    "id": "c4-d5-37",
+    "word": "community",
+    "phonetic": "/kəˈmjuːnəti/",
+    "pos": "n.",
+    "meaning": "社区；社会团体；界",
+    "example": "Weekend book swaps bring the whole neighborhood community together.",
+    "exampleCn": "周末换书活动把整个街区社区凝聚在一起。"
+  },
+  {
+    "id": "c4-d5-38",
+    "word": "urban",
+    "phonetic": "/ˈɜːbən/",
+    "pos": "adj.",
+    "meaning": "城市的；都市的",
+    "example": "Pocket parks add welcome greenery to dense urban streets.",
+    "exampleCn": "口袋公园为密集的城市街道增添了宜人的绿意。"
+  },
+  {
+    "id": "c4-d5-39",
+    "word": "rural",
+    "phonetic": "/ˈrʊərəl/",
+    "pos": "adj.",
+    "meaning": "农村的；乡村的；田园的",
+    "example": "Paved roads and 5G towers have connected remote rural villages.",
+    "exampleCn": "硬化公路和5G基站把偏远乡村连接了起来。"
+  },
+  {
+    "id": "c4-d5-40",
+    "word": "domestic",
+    "phonetic": "/dəˈmestɪk/",
+    "pos": "adj.",
+    "meaning": "国内的；家庭的；家养的",
+    "example": "Domestic travel surged during the week-long autumn holiday.",
+    "exampleCn": "为期一周的秋假期间，国内旅游人数大幅上升。"
+  },
+  {
+    "id": "c4-d5-41",
+    "word": "global",
+    "phonetic": "/ˈɡləʊbl/",
+    "pos": "adj.",
+    "meaning": "全球的；全世界的；整体的",
+    "example": "Clean ocean protection requires global cooperation across borders.",
+    "exampleCn": "清洁海洋保护需要跨越国界的全球合作。"
+  },
+  {
+    "id": "c4-d5-42",
+    "word": "authority",
+    "phonetic": "/ɔːˈθɒrəti/",
+    "pos": "n.",
+    "meaning": "当局；权威；职权",
+    "example": "Health authorities issued tips on staying hydrated in hot weather.",
+    "exampleCn": "卫生部门发布了高温天气补水指南。"
+  },
+  {
+    "id": "c4-d5-43",
+    "word": "institution",
+    "phonetic": "/ˌɪnstɪˈtjuːʃn/",
+    "pos": "n.",
+    "meaning": "机构；制度；高等院校",
+    "example": "Research institutions share open datasets to speed up discovery.",
+    "exampleCn": "科研机构共享开放数据集以加速科学发现。"
+  },
+  {
+    "id": "c4-d5-44",
+    "word": "association",
+    "phonetic": "/əˌsəʊsiˈeɪʃn/",
+    "pos": "n.",
+    "meaning": "协会；社团；关联",
+    "example": "The student photography association holds an exhibition every May.",
+    "exampleCn": "学生摄影协会每年五月举办一次展览。"
+  },
+  {
+    "id": "c4-d5-45",
+    "word": "charity",
+    "phonetic": "/ˈtʃærəti/",
+    "pos": "n.",
+    "meaning": "慈善机构；慈善事业；仁慈",
+    "example": "Proceeds from the campus concert went to a children's book charity.",
+    "exampleCn": "校园音乐会的收入捐给了一家儿童图书慈善机构。"
+  },
+  {
+    "id": "c4-d5-46",
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪə(r)/",
+    "pos": "n./v.",
+    "meaning": "志愿者；自愿做",
+    "example": "Hundreds of students volunteer as tour guides during campus open days.",
+    "exampleCn": "数百名学生在校园开放日期间担任志愿讲解员。"
+  },
+  {
+    "id": "c4-d5-47",
+    "word": "legal",
+    "phonetic": "/ˈliːɡl/",
+    "pos": "adj.",
+    "meaning": "合法的；法律的",
+    "example": "Free clinics offer basic legal advice to low-income workers.",
+    "exampleCn": "公益法律诊所向低收入劳动者提供基础法律咨询。"
+  },
+  {
+    "id": "c4-d5-48",
+    "word": "crime",
+    "phonetic": "/kraɪm/",
+    "pos": "n.",
+    "meaning": "犯罪；罪行；罪过",
+    "example": "Better street lighting helped lower nighttime neighborhood crime.",
+    "exampleCn": "更完善的街道照明有助于降低夜间社区犯罪率。"
+  },
+  {
+    "id": "c4-d5-49",
+    "word": "equality",
+    "phonetic": "/iˈkwɒləti/",
+    "pos": "n.",
+    "meaning": "平等；均等",
+    "example": "Equal pay for equal work is a core principle of workplace equality.",
+    "exampleCn": "同工同酬是职场平等的一项核心原则。"
+  },
+  {
+    "id": "c4-d5-50",
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃn/",
+    "pos": "n.",
+    "meaning": "传统；惯例",
+    "example": "Sharing mooncakes in autumn is a cherished family tradition.",
+    "exampleCn": "秋天分享月饼是一项珍贵的家庭传统。"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d3-01",
+    "word": "essential",
+    "phonetic": "/ɪˈsenʃl/",
+    "pos": "adj.",
+    "meaning": "必不可少的；本质的；基本的",
+    "example": "Adequate sleep is essential for memory and concentration.",
+    "exampleCn": "充足的睡眠对记忆力和注意力至关重要。"
+  },
+  {
+    "id": "c4-d3-02",
+    "word": "vital",
+    "phonetic": "/ˈvaɪtl/",
+    "pos": "adj.",
+    "meaning": "至关重要的；充满活力的",
+    "example": "Forests play a vital role in absorbing atmospheric carbon.",
+    "exampleCn": "森林在吸收大气碳排放方面发挥着至关重要的作用。"
+  },
+  {
+    "id": "c4-d3-03",
+    "word": "crucial",
+    "phonetic": "/ˈkruːʃl/",
+    "pos": "adj.",
+    "meaning": "关键性的；至关重要的",
+    "example": "Time management is crucial when balancing study and part-time work.",
+    "exampleCn": "兼顾学习与兼职时，时间管理非常关键。"
+  },
+  {
+    "id": "c4-d3-04",
+    "word": "fundamental",
+    "phonetic": "/ˌfʌndəˈmentl/",
+    "pos": "adj.",
+    "meaning": "根本的；基础的；基本的",
+    "example": "Vocabulary is a fundamental building block of reading speed.",
+    "exampleCn": "词汇是阅读速度的基础要素。"
+  },
+  {
+    "id": "c4-d3-05",
+    "word": "primary",
+    "phonetic": "/ˈpraɪməri/",
+    "pos": "adj.",
+    "meaning": "首要的；主要的；初级的",
+    "example": "Safety remains our primary concern during outdoor field trips.",
+    "exampleCn": "户外实地考察期间，安全始终是我们的首要关注点。"
+  },
+  {
+    "id": "c4-d3-06",
+    "word": "minor",
+    "phonetic": "/ˈmaɪnə(r)/",
+    "pos": "adj./n.",
+    "meaning": "较小的；次要的；辅修科目",
+    "example": "Only minor edits were needed before publishing the article.",
+    "exampleCn": "文章发表前只需要做些微小的修改。"
+  },
+  {
+    "id": "c4-d3-07",
+    "word": "slight",
+    "phonetic": "/slaɪt/",
+    "pos": "adj.",
+    "meaning": "轻微的；细小的",
+    "example": "Even a slight temperature change can affect sensitive plants.",
+    "exampleCn": "哪怕轻微的温度变化也会影响敏感植物。"
+  },
+  {
+    "id": "c4-d3-08",
+    "word": "vast",
+    "phonetic": "/vɑːst/",
+    "pos": "adj.",
+    "meaning": "巨大的；广阔的；浩瀚的",
+    "example": "The internet provides access to a vast library of open courses.",
+    "exampleCn": "互联网提供了浩瀚的公开课资源库。"
+  },
+  {
+    "id": "c4-d3-09",
+    "word": "enormous",
+    "phonetic": "/ɪˈnɔːməs/",
+    "pos": "adj.",
+    "meaning": "巨大的；庞大的",
+    "example": "Volunteers put enormous effort into organizing the charity run.",
+    "exampleCn": "志愿者为组织这次慈善长跑付出了巨大努力。"
+  },
+  {
+    "id": "c4-d3-10",
+    "word": "immense",
+    "phonetic": "/ɪˈmens/",
+    "pos": "adj.",
+    "meaning": "极大的；巨大的；无限的",
+    "example": "Graduating from college brought her a sense of immense pride.",
+    "exampleCn": "大学毕业给她带来了极大的自豪感。"
+  },
+  {
+    "id": "c4-d3-11",
+    "word": "massive",
+    "phonetic": "/ˈmæsɪv/",
+    "pos": "adj.",
+    "meaning": "大规模的；厚重的；巨大的",
+    "example": "Massive investment in rail lines shortened intercity travel times.",
+    "exampleCn": "对铁路线的大规模投资缩短了城际出行时间。"
+  },
+  {
+    "id": "c4-d3-12",
+    "word": "considerable",
+    "phonetic": "/kənˈsɪdərəbl/",
+    "pos": "adj.",
+    "meaning": "相当大的；可观的",
+    "example": "Energy-saving bulbs save households a considerable sum each year.",
+    "exampleCn": "节能灯泡每年能为家庭节省相当可观的一笔开支。"
+  },
+  {
+    "id": "c4-d3-13",
+    "word": "sufficient",
+    "phonetic": "/səˈfɪʃnt/",
+    "pos": "adj.",
+    "meaning": "足够的；充足的",
+    "example": "Make sure you allow sufficient time to review your answers.",
+    "exampleCn": "请确保留出充足的时间检查答案。"
+  },
+  {
+    "id": "c4-d3-14",
+    "word": "adequate",
+    "phonetic": "/ˈædɪkwət/",
+    "pos": "adj.",
+    "meaning": "足够的；合格的；适当的",
+    "example": "Outdoor hikers should carry adequate drinking water in summer.",
+    "exampleCn": "夏季户外徒步者应携带充足的饮用水。"
+  },
+  {
+    "id": "c4-d3-15",
+    "word": "excessive",
+    "phonetic": "/ɪkˈsesɪv/",
+    "pos": "adj.",
+    "meaning": "过度的；过多的；过分的",
+    "example": "Excessive packaging creates unnecessary household garbage.",
+    "exampleCn": "过度包装会产生不必要的家庭垃圾。"
+  },
+  {
+    "id": "c4-d3-16",
+    "word": "moderate",
+    "phonetic": "/ˈmɒdərət/",
+    "pos": "adj./v.",
+    "meaning": "适度的；温和的；缓和",
+    "example": "Moderate daily exercise improves mood without causing exhaustion.",
+    "exampleCn": "每天适度锻炼既能改善心情又不会造成筋疲力尽。"
+  },
+  {
+    "id": "c4-d3-17",
+    "word": "unique",
+    "phonetic": "/juːˈniːk/",
+    "pos": "adj.",
+    "meaning": "独特的；独一无二的",
+    "example": "Each region has its own unique culinary traditions.",
+    "exampleCn": "每个地区都有自己独特的饮食传统。"
+  },
+  {
+    "id": "c4-d3-18",
+    "word": "distinct",
+    "phonetic": "/dɪˈstɪŋkt/",
+    "pos": "adj.",
+    "meaning": "截然不同的；清晰的；明显的",
+    "example": "The island is divided into two distinct climate zones.",
+    "exampleCn": "这座岛屿分为两个截然不同的气候带。"
+  },
+  {
+    "id": "c4-d3-19",
+    "word": "typical",
+    "phonetic": "/ˈtɪpɪkl/",
+    "pos": "adj.",
+    "meaning": "典型的；有代表性的；一贯的",
+    "example": "A typical lecture lasts forty-five minutes followed by Q&A.",
+    "exampleCn": "一节典型的讲座持续四十五分钟，随后是问答环节。"
+  },
+  {
+    "id": "c4-d3-20",
+    "word": "universal",
+    "phonetic": "/ˌjuːnɪˈvɜːsl/",
+    "pos": "adj.",
+    "meaning": "普遍的；通用的；全世界的",
+    "example": "Music is often described as a universal human language.",
+    "exampleCn": "音乐常被形容为一种全人类通用的语言。"
+  },
+  {
+    "id": "c4-d3-21",
+    "word": "widespread",
+    "phonetic": "/ˈwaɪdspred/",
+    "pos": "adj.",
+    "meaning": "广泛的；普遍的",
+    "example": "Wireless headphones have gained widespread popularity among commuters.",
+    "exampleCn": "无线耳机在通勤族中获得了广泛欢迎。"
+  },
+  {
+    "id": "c4-d3-22",
+    "word": "rare",
+    "phonetic": "/reə(r)/",
+    "pos": "adj.",
+    "meaning": "罕见的；珍贵的；稀有的",
+    "example": "The botanical garden protects several rare mountain orchids.",
+    "exampleCn": "植物园保护着几种珍稀的高山兰花。"
+  },
+  {
+    "id": "c4-d3-23",
+    "word": "frequent",
+    "phonetic": "/ˈfriːkwənt/",
+    "pos": "adj.",
+    "meaning": "频繁的；经常发生的",
+    "example": "Frequent short breaks prevent eye strain when working on laptops.",
+    "exampleCn": "使用笔记本电脑办公时，频繁的短暂休息能防止视疲劳。"
+  },
+  {
+    "id": "c4-d3-24",
+    "word": "occasional",
+    "phonetic": "/əˈkeɪʒənl/",
+    "pos": "adj.",
+    "meaning": "偶尔的；不经常的",
+    "example": "Occasional setbacks are a normal part of learning any language.",
+    "exampleCn": "偶尔的挫折是学习任何语言的正常现象。"
+  },
+  {
+    "id": "c4-d3-25",
+    "word": "flexible",
+    "phonetic": "/ˈfleksəbl/",
+    "pos": "adj.",
+    "meaning": "灵活的；有弹性的；可变通的",
+    "example": "Online courses offer flexible schedules for working adults.",
+    "exampleCn": "在线课程为在职成年人提供了灵活的时间安排。"
+  },
+  {
+    "id": "c4-d3-26",
+    "word": "rigid",
+    "phonetic": "/ˈrɪdʒɪd/",
+    "pos": "adj.",
+    "meaning": "僵化的；死板的；坚硬的",
+    "example": "Rigid rules sometimes discourage creative problem-solving.",
+    "exampleCn": "死板的规则有时会打击创造性解决问题的积极性。"
+  },
+  {
+    "id": "c4-d3-27",
+    "word": "complex",
+    "phonetic": "/ˈkɒmpleks/",
+    "pos": "adj./n.",
+    "meaning": "复杂的；综合性的；建筑群",
+    "example": "Diagrams make complex scientific processes much easier to grasp.",
+    "exampleCn": "图表让复杂的科学过程变得更容易理解。"
+  },
+  {
+    "id": "c4-d3-28",
+    "word": "complicated",
+    "phonetic": "/ˈkɒmplɪkeɪtɪd/",
+    "pos": "adj.",
+    "meaning": "复杂的；难懂的",
+    "example": "The new tax form is far less complicated than last year's version.",
+    "exampleCn": "新税表比去年的版本简单多了。"
+  },
+  {
+    "id": "c4-d3-29",
+    "word": "diverse",
+    "phonetic": "/daɪˈvɜːs/",
+    "pos": "adj.",
+    "meaning": "多样的；不同的；多元的",
+    "example": "University clubs attract students with diverse hobbies and talents.",
+    "exampleCn": "大学社团吸引着拥有多元爱好与才华的学生。"
+  },
+  {
+    "id": "c4-d3-30",
+    "word": "identical",
+    "phonetic": "/aɪˈdentɪkl/",
+    "pos": "adj.",
+    "meaning": "完全相同的；同一的",
+    "example": "No two snowflakes have an identical crystal structure.",
+    "exampleCn": "没有两片雪花拥有完全相同的晶体结构。"
+  },
+  {
+    "id": "c4-d3-31",
+    "word": "similar",
+    "phonetic": "/ˈsɪmələ(r)/",
+    "pos": "adj.",
+    "meaning": "相似的；类似的",
+    "example": "Both cities face similar challenges with rush-hour traffic.",
+    "exampleCn": "两座城市在高峰期交通方面面临着相似的挑战。"
+  },
+  {
+    "id": "c4-d3-32",
+    "word": "relevant",
+    "phonetic": "/ˈreləvənt/",
+    "pos": "adj.",
+    "meaning": "相关的；切题的；有意义的",
+    "example": "Applicants should highlight work experience relevant to the role.",
+    "exampleCn": "求职者应当突出与岗位相关的工作经历。"
+  },
+  {
+    "id": "c4-d3-33",
+    "word": "practical",
+    "phonetic": "/ˈpræktɪkl/",
+    "pos": "adj.",
+    "meaning": "实用的；实际的；切实可行的",
+    "example": "Internships give college juniors valuable practical experience.",
+    "exampleCn": "实习为大三学生提供了宝贵的实践经验。"
+  },
+  {
+    "id": "c4-d3-34",
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃnt/",
+    "pos": "adj.",
+    "meaning": "高效的；有能力的",
+    "example": "Subways are the most efficient way to cross crowded cities.",
+    "exampleCn": "地铁是穿越拥挤城市最高效的出行方式。"
+  },
+  {
+    "id": "c4-d3-35",
+    "word": "effective",
+    "phonetic": "/ɪˈfektɪv/",
+    "pos": "adj.",
+    "meaning": "有效的；起作用的",
+    "example": "Testing yourself with flashcards is an effective study method.",
+    "exampleCn": "用闪卡自我测试是一种高效的学习方法。"
+  },
+  {
+    "id": "c4-d3-36",
+    "word": "reliable",
+    "phonetic": "/rɪˈlaɪəbl/",
+    "pos": "adj.",
+    "meaning": "可靠的；可信赖的",
+    "example": "Always check reliable academic databases when writing papers.",
+    "exampleCn": "写论文时务必查阅可靠的学术数据库。"
+  },
+  {
+    "id": "c4-d3-37",
+    "word": "potential",
+    "phonetic": "/pəˈtenʃl/",
+    "pos": "adj./n.",
+    "meaning": "潜在的；可能的；潜力",
+    "example": "Good coaches help young athletes unlock their full potential.",
+    "exampleCn": "好教练帮助年轻运动员充分发挥潜能。"
+  },
+  {
+    "id": "c4-d3-38",
+    "word": "available",
+    "phonetic": "/əˈveɪləbl/",
+    "pos": "adj.",
+    "meaning": "可获得的；可用的；有空的",
+    "example": "Free Wi-Fi is available throughout the municipal library.",
+    "exampleCn": "市图书馆全馆提供免费无线网络。"
+  },
+  {
+    "id": "c4-d3-39",
+    "word": "accessible",
+    "phonetic": "/əkˈsesəbl/",
+    "pos": "adj.",
+    "meaning": "易接近的；可使用的；平易近人的",
+    "example": "Ramps and elevators make subway stations accessible to everyone.",
+    "exampleCn": "坡道和电梯让所有人都能无障碍进出地铁站。"
+  },
+  {
+    "id": "c4-d3-40",
+    "word": "sensitive",
+    "phonetic": "/ˈsensətɪv/",
+    "pos": "adj.",
+    "meaning": "敏感的；体贴的；灵敏的",
+    "example": "Good teachers are sensitive to changes in students' moods.",
+    "exampleCn": "好老师对学生情绪的变化很敏感体贴。"
+  },
+  {
+    "id": "c4-d3-41",
+    "word": "sensible",
+    "phonetic": "/ˈsensəbl/",
+    "pos": "adj.",
+    "meaning": "明智的；合情理的；务实的",
+    "example": "Wearing comfortable shoes is a sensible choice for museum visits.",
+    "exampleCn": "参观博物馆时穿舒适的鞋子是明智的选择。"
+  },
+  {
+    "id": "c4-d3-42",
+    "word": "precious",
+    "phonetic": "/ˈpreʃəs/",
+    "pos": "adj.",
+    "meaning": "宝贵的；珍贵的",
+    "example": "Clean fresh water is one of Earth's most precious resources.",
+    "exampleCn": "清洁淡水是地球上最宝贵的资源之一。"
+  },
+  {
+    "id": "c4-d3-43",
+    "word": "valuable",
+    "phonetic": "/ˈvæljuəbl/",
+    "pos": "adj.",
+    "meaning": "有价值的；宝贵的；贵重的",
+    "example": "Mistakes provide valuable lessons when we reflect on them.",
+    "exampleCn": "当我们反思错误时，错误能提供宝贵的经验教训。"
+  },
+  {
+    "id": "c4-d3-44",
+    "word": "beneficial",
+    "phonetic": "/ˌbenɪˈfɪʃl/",
+    "pos": "adj.",
+    "meaning": "有益的；有利的",
+    "example": "Bilingual education is beneficial to brain development.",
+    "exampleCn": "双语教育对大脑发育有益。"
+  },
+  {
+    "id": "c4-d3-45",
+    "word": "harmful",
+    "phonetic": "/ˈhɑːmfl/",
+    "pos": "adj.",
+    "meaning": "有害的；造成伤害的",
+    "example": "Secondhand smoke is especially harmful to young children.",
+    "exampleCn": "二手烟对幼儿尤其有害。"
+  },
+  {
+    "id": "c4-d3-46",
+    "word": "urgent",
+    "phonetic": "/ˈɜːdʒənt/",
+    "pos": "adj.",
+    "meaning": "紧急的；迫切的",
+    "example": "Protecting coastal wetlands requires urgent community action.",
+    "exampleCn": "保护沿海湿地需要迫切的社区行动。"
+  },
+  {
+    "id": "c4-d3-47",
+    "word": "appropriate",
+    "phonetic": "/əˈprəʊpriət/",
+    "pos": "adj.",
+    "meaning": "恰当的；合适的",
+    "example": "Choose formal clothes appropriate for a job interview.",
+    "exampleCn": "选择适合求职面试的正式着装。"
+  },
+  {
+    "id": "c4-d3-48",
+    "word": "capable",
+    "phonetic": "/ˈkeɪpəbl/",
+    "pos": "adj.",
+    "meaning": "有能力的；能干的",
+    "example": "Solar roofs are capable of powering an entire household.",
+    "exampleCn": "太阳能屋顶有能力为整个家庭供电。"
+  },
+  {
+    "id": "c4-d3-49",
+    "word": "aware",
+    "phonetic": "/əˈweə(r)/",
+    "pos": "adj.",
+    "meaning": "意识到的；知道的；察觉到的",
+    "example": "Shoppers are increasingly aware of nutrition labels on food.",
+    "exampleCn": "消费者越来越关注食品包装上的营养标签。"
+  },
+  {
+    "id": "c4-d3-50",
+    "word": "familiar",
+    "phonetic": "/fəˈmɪliə(r)/",
+    "pos": "adj.",
+    "meaning": "熟悉的；常见的",
+    "example": "Reading past papers makes students familiar with exam question types.",
+    "exampleCn": "做历年真题能让学生熟悉考试题型。"
+  }
+]

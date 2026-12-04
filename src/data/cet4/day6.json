@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c4-d6-01",
+    "word": "technology",
+    "phonetic": "/tekˈnɒlədʒi/",
+    "pos": "n.",
+    "meaning": "技术；科技；工艺",
+    "example": "Voice recognition technology makes hands-free typing effortless.",
+    "exampleCn": "语音识别技术让免手打字变得轻而易举。"
+  },
+  {
+    "id": "c4-d6-02",
+    "word": "digital",
+    "phonetic": "/ˈdɪdʒɪtl/",
+    "pos": "adj.",
+    "meaning": "数字的；数码的",
+    "example": "Digital textbooks allow students to highlight and search notes instantly.",
+    "exampleCn": "电子教材让学生能够即时高亮和搜索笔记。"
+  },
+  {
+    "id": "c4-d6-03",
+    "word": "device",
+    "phonetic": "/dɪˈvaɪs/",
+    "pos": "n.",
+    "meaning": "设备；装置；仪器",
+    "example": "Turn off electronic devices thirty minutes before going to sleep.",
+    "exampleCn": "睡前三十分钟请关闭电子设备。"
+  },
+  {
+    "id": "c4-d6-04",
+    "word": "equipment",
+    "phonetic": "/ɪˈkwɪpmənt/",
+    "pos": "n.",
+    "meaning": "设备；装备；器材",
+    "example": "The campus gym installed brand-new rowing equipment this month.",
+    "exampleCn": "校园健身房本月安装了全新的划船机器材。"
+  },
+  {
+    "id": "c4-d6-05",
+    "word": "facility",
+    "phonetic": "/fəˈsɪləti/",
+    "pos": "n.",
+    "meaning": "设施；场所；便利条件",
+    "example": "Sports facilities on campus stay open until ten every evening.",
+    "exampleCn": "校园体育设施每晚开放至十点。"
+  },
+  {
+    "id": "c4-d6-06",
+    "word": "network",
+    "phonetic": "/ˈnetwɜːk/",
+    "pos": "n./v.",
+    "meaning": "网络；网状系统；建立人脉",
+    "example": "The city expanded its subway network with three new lines.",
+    "exampleCn": "该市新增三条线路，扩建了地铁网络。"
+  },
+  {
+    "id": "c4-d6-07",
+    "word": "software",
+    "phonetic": "/ˈsɒftweə(r)/",
+    "pos": "n.",
+    "meaning": "软件；程序",
+    "example": "Regular software updates fix security bugs and improve speed.",
+    "exampleCn": "定期软件更新能修复安全漏洞并提升运行速度。"
+  },
+  {
+    "id": "c4-d6-08",
+    "word": "database",
+    "phonetic": "/ˈdeɪtəbeɪs/",
+    "pos": "n.",
+    "meaning": "数据库；资料库",
+    "example": "Students can search thousands of journals in the library database.",
+    "exampleCn": "学生可以在图书馆数据库中检索数千种期刊。"
+  },
+  {
+    "id": "c4-d6-09",
+    "word": "virtual",
+    "phonetic": "/ˈvɜːtʃuəl/",
+    "pos": "adj.",
+    "meaning": "虚拟的；实质上的",
+    "example": "Museums offer virtual tours for viewers around the world.",
+    "exampleCn": "博物馆向全球观众提供虚拟导览。"
+  },
+  {
+    "id": "c4-d6-10",
+    "word": "intelligent",
+    "phonetic": "/ɪnˈtelɪdʒənt/",
+    "pos": "adj.",
+    "meaning": "智能的；聪明的；有才智的",
+    "example": "Intelligent traffic lights adjust timing based on real-time road flow.",
+    "exampleCn": "智能红绿灯根据实时车流量自动调节时长。"
+  },
+  {
+    "id": "c4-d6-11",
+    "word": "automatic",
+    "phonetic": "/ˌɔːtəˈmætɪk/",
+    "pos": "adj.",
+    "meaning": "自动的；无意识的",
+    "example": "Automatic sliding doors save heating energy in winter.",
+    "exampleCn": "自动感应滑门在冬季能节省供暖能源。"
+  },
+  {
+    "id": "c4-d6-12",
+    "word": "invent",
+    "phonetic": "/ɪnˈvent/",
+    "pos": "v.",
+    "meaning": "发明；创造；虚构",
+    "example": "Engineers invented a lightweight water filter for backpackers.",
+    "exampleCn": "工程师为背包客发明了一种轻便净水器。"
+  },
+  {
+    "id": "c4-d6-13",
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvə(r)/",
+    "pos": "v.",
+    "meaning": "发现；发觉；查明",
+    "example": "Marine biologists discovered a colorful reef fish species.",
+    "exampleCn": "海洋生物学家发现了一种色彩斑斓的珊瑚礁鱼类。"
+  },
+  {
+    "id": "c4-d6-14",
+    "word": "experiment",
+    "phonetic": "/ɪkˈsperɪmənt/",
+    "pos": "n./v.",
+    "meaning": "实验；试验；尝试",
+    "example": "Students repeated the chemistry experiment three times to check accuracy.",
+    "exampleCn": "学生将化学实验重复做了三次以核对准确性。"
+  },
+  {
+    "id": "c4-d6-15",
+    "word": "laboratory",
+    "phonetic": "/ləˈbɒrətri/",
+    "pos": "n.",
+    "meaning": "实验室；研究室",
+    "example": "Food samples are tested carefully in an independent laboratory.",
+    "exampleCn": "食品样本在独立实验室里接受严格检测。"
+  },
+  {
+    "id": "c4-d6-16",
+    "word": "research",
+    "phonetic": "/rɪˈsɜːtʃ/",
+    "pos": "n./v.",
+    "meaning": "研究；调查；探索",
+    "example": "Recent sleep research highlights the value of a dark bedroom.",
+    "exampleCn": "近期睡眠研究强调了黑暗卧室环境的重要性。"
+  },
+  {
+    "id": "c4-d6-17",
+    "word": "survey",
+    "phonetic": "/ˈsɜːveɪ/",
+    "pos": "n./v.",
+    "meaning": "调查；民意测验；勘测",
+    "example": "A campus dining survey collected feedback from two thousand students.",
+    "exampleCn": "一项校园餐饮调查收集了两千名学生的反馈。"
+  },
+  {
+    "id": "c4-d6-18",
+    "word": "data",
+    "phonetic": "/ˈdeɪtə/",
+    "pos": "n.",
+    "meaning": "数据；资料",
+    "example": "Charts help readers understand statistical data at a glance.",
+    "exampleCn": "图表帮助读者一目了然地读懂统计数据。"
+  },
+  {
+    "id": "c4-d6-19",
+    "word": "sample",
+    "phonetic": "/ˈsɑːmpl/",
+    "pos": "n./v.",
+    "meaning": "样本；样品；品尝；抽样",
+    "example": "Scientists collected soil samples from five mountain altitudes.",
+    "exampleCn": "科学家从五个山地海拔高度采集了土壤样本。"
+  },
+  {
+    "id": "c4-d6-20",
+    "word": "theory",
+    "phonetic": "/ˈθɪəri/",
+    "pos": "n.",
+    "meaning": "理论；学说；原理",
+    "example": "Good courses connect abstract theory with real-world cases.",
+    "exampleCn": "优秀的课程将抽象理论与真实案例结合起来。"
+  },
+  {
+    "id": "c4-d6-21",
+    "word": "principle",
+    "phonetic": "/ˈprɪnsəpl/",
+    "pos": "n.",
+    "meaning": "原则；原理；准则",
+    "example": "Honesty is the most basic principle of academic writing.",
+    "exampleCn": "诚实是学术写作最基本的准则。"
+  },
+  {
+    "id": "c4-d6-22",
+    "word": "phenomenon",
+    "phonetic": "/fəˈnɒmɪnən/",
+    "pos": "n.",
+    "meaning": "现象；奇迹；非凡的人",
+    "example": "Northern lights are a breathtaking natural phenomenon.",
+    "exampleCn": "北极光是一种令人叹为观止的自然现象。"
+  },
+  {
+    "id": "c4-d6-23",
+    "word": "factor",
+    "phonetic": "/ˈfæktə(r)/",
+    "pos": "n.",
+    "meaning": "因素；要素",
+    "example": "walkability is a key factor when families choose neighborhoods.",
+    "exampleCn": "步行便利度是家庭选择居住社区时的关键因素。"
+  },
+  {
+    "id": "c4-d6-24",
+    "word": "element",
+    "phonetic": "/ˈelɪmənt/",
+    "pos": "n.",
+    "meaning": "要素；元素；成分",
+    "example": "Trust is an essential element of any lasting friendship.",
+    "exampleCn": "信任是任何持久友谊的必要元素。"
+  },
+  {
+    "id": "c4-d6-25",
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃə(r)/",
+    "pos": "n./v.",
+    "meaning": "特征；特色；以…为特色",
+    "example": "Offline pronunciation is a favorite feature of this study app.",
+    "exampleCn": "离线发音是这款学习应用最受欢迎的特色功能。"
+  },
+  {
+    "id": "c4-d6-26",
+    "word": "function",
+    "phonetic": "/ˈfʌŋkʃn/",
+    "pos": "n./v.",
+    "meaning": "功能；作用；运转",
+    "example": "Heart-rate tracking is a built-in function on most fitness bands.",
+    "exampleCn": "心率追踪是大多数运动手环的内置功能。"
+  },
+  {
+    "id": "c4-d6-27",
+    "word": "structure",
+    "phonetic": "/ˈstrʌktʃə(r)/",
+    "pos": "n./v.",
+    "meaning": "结构；构造；建筑物；组织",
+    "example": "Clear paragraph structure makes essays easy for graders to follow.",
+    "exampleCn": "清晰的段落结构让阅卷老师很容易理清文章脉络。"
+  },
+  {
+    "id": "c4-d6-28",
+    "word": "system",
+    "phonetic": "/ˈsɪstəm/",
+    "pos": "n.",
+    "meaning": "系统；体系；制度",
+    "example": "A campus bike-sharing system reduced short shuttle bus trips.",
+    "exampleCn": "校园共享单车系统减少了短途摆渡车的出行需求。"
+  },
+  {
+    "id": "c4-d6-29",
+    "word": "process",
+    "phonetic": "/ˈprəʊses/",
+    "pos": "n./v.",
+    "meaning": "过程；流程；加工；处理",
+    "example": "Learning vocabulary is a gradual process rather than a one-day task.",
+    "exampleCn": "背单词是一个循序渐进的过程，而非一日之功。"
+  },
+  {
+    "id": "c4-d6-30",
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "pos": "n.",
+    "meaning": "环境；自然环境",
+    "example": "Quiet study rooms create an ideal environment for exam prep.",
+    "exampleCn": "安静的自习室为备考创造了理想的环境。"
+  },
+  {
+    "id": "c4-d6-31",
+    "word": "climate",
+    "phonetic": "/ˈklaɪmət/",
+    "pos": "n.",
+    "meaning": "气候；风气；氛围",
+    "example": "Tea bushes thrive in a warm and humid mountain climate.",
+    "exampleCn": "茶树在温暖湿润的高山气候中茁壮生长。"
+  },
+  {
+    "id": "c4-d6-32",
+    "word": "atmosphere",
+    "phonetic": "/ˈætməsfɪə(r)/",
+    "pos": "n.",
+    "meaning": "大气层；气氛；氛围",
+    "example": "Warm lighting gives the campus bookstore a cozy atmosphere.",
+    "exampleCn": "柔和温暖的灯光赋予校园书店温馨的氛围。"
+  },
+  {
+    "id": "c4-d6-33",
+    "word": "pollution",
+    "phonetic": "/pəˈluːʃn/",
+    "pos": "n.",
+    "meaning": "污染；污染物",
+    "example": "Replacing coal boilers greatly reduced winter air pollution.",
+    "exampleCn": "淘汰燃煤锅炉大幅减少了冬季空气污染。"
+  },
+  {
+    "id": "c4-d6-34",
+    "word": "carbon",
+    "phonetic": "/ˈkɑːbən/",
+    "pos": "n.",
+    "meaning": "碳；碳排放",
+    "example": "Taking the train instead of flying lowers your carbon footprint.",
+    "exampleCn": "乘火车代替坐飞机能降低你的碳足迹。"
+  },
+  {
+    "id": "c4-d6-35",
+    "word": "energy",
+    "phonetic": "/ˈenədʒi/",
+    "pos": "n.",
+    "meaning": "能源；精力；能量",
+    "example": "Wind and solar power supply a growing share of clean energy.",
+    "exampleCn": "风能和太阳能在清洁能源供应中所占比例越来越大。"
+  },
+  {
+    "id": "c4-d6-36",
+    "word": "resource",
+    "phonetic": "/rɪˈsɔːs/",
+    "pos": "n.",
+    "meaning": "资源；资料；财力",
+    "example": "Forests are a renewable natural resource when managed wisely.",
+    "exampleCn": "只要科学管理，森林就是一种可再生自然资源。"
+  },
+  {
+    "id": "c4-d6-37",
+    "word": "fuel",
+    "phonetic": "/ˈfjuːəl/",
+    "pos": "n./v.",
+    "meaning": "燃料；给…加燃料；刺激",
+    "example": "Hybrid buses save up to thirty percent on fuel consumption.",
+    "exampleCn": "混合动力公交车可节省高达百分之三十的油耗。"
+  },
+  {
+    "id": "c4-d6-38",
+    "word": "plastic",
+    "phonetic": "/ˈplæstɪk/",
+    "pos": "n./adj.",
+    "meaning": "塑料；塑料制的",
+    "example": "Cafes offer a small discount if you skip plastic straws and cups.",
+    "exampleCn": "如果你不使用塑料吸管和塑料杯，咖啡馆会提供小额折扣。"
+  },
+  {
+    "id": "c4-d6-39",
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "pos": "n./v.",
+    "meaning": "浪费；废弃物；白费",
+    "example": "Smaller portion options in dining halls help cut food waste.",
+    "exampleCn": "食堂推出小份菜选项有助于减少食物浪费。"
+  },
+  {
+    "id": "c4-d6-40",
+    "word": "species",
+    "phonetic": "/ˈspiːʃiːz/",
+    "pos": "n.",
+    "meaning": "物种；种类",
+    "example": "National parks protect hundreds of endangered bird species.",
+    "exampleCn": "国家公园保护着数百种濒危鸟类物种。"
+  },
+  {
+    "id": "c4-d6-41",
+    "word": "wildlife",
+    "phonetic": "/ˈwaɪldlaɪf/",
+    "pos": "n.",
+    "meaning": "野生动物；野生生物",
+    "example": "Green bridges over highways allow wildlife to cross safely.",
+    "exampleCn": "高速公路上方的生态廊道让野生动物能够安全穿行。"
+  },
+  {
+    "id": "c4-d6-42",
+    "word": "ocean",
+    "phonetic": "/ˈəʊʃn/",
+    "pos": "n.",
+    "meaning": "海洋；大海",
+    "example": "Healthy oceans absorb heat and regulate global weather patterns.",
+    "exampleCn": "健康的海洋吸收热量并调节全球气候模式。"
+  },
+  {
+    "id": "c4-d6-43",
+    "word": "soil",
+    "phonetic": "/sɔɪl/",
+    "pos": "n.",
+    "meaning": "土壤；土地；国土",
+    "example": "Composting kitchen scraps enriches garden soil naturally.",
+    "exampleCn": "将厨余堆肥能自然地肥沃花园土壤。"
+  },
+  {
+    "id": "c4-d6-44",
+    "word": "disaster",
+    "phonetic": "/dɪˈzɑːstə(r)/",
+    "pos": "n.",
+    "meaning": "灾难；灾害；彻底失败",
+    "example": "Early warning alerts save lives before natural disasters strike.",
+    "exampleCn": "早期预警通知能在自然灾害来袭前挽救生命。"
+  },
+  {
+    "id": "c4-d6-45",
+    "word": "flood",
+    "phonetic": "/flʌd/",
+    "pos": "n./v.",
+    "meaning": "洪水；淹没；大量涌入",
+    "example": "Sponge-city parks soak up rainwater to prevent street floods.",
+    "exampleCn": "海绵城市公园吸收雨水以防止街道内涝。"
+  },
+  {
+    "id": "c4-d6-46",
+    "word": "signal",
+    "phonetic": "/ˈsɪɡnəl/",
+    "pos": "n./v.",
+    "meaning": "信号；标志；发信号",
+    "example": "High-speed trains now maintain stable mobile phone signals in tunnels.",
+    "exampleCn": "高铁现在在隧道内也能保持稳定的手机信号。"
+  },
+  {
+    "id": "c4-d6-47",
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "pos": "v./n.",
+    "meaning": "发射；发起；推出（新产品）",
+    "example": "The space agency plans to launch a weather satellite next month.",
+    "exampleCn": "航天局计划下个月发射一颗气象卫星。"
+  },
+  {
+    "id": "c4-d6-48",
+    "word": "orbit",
+    "phonetic": "/ˈɔːbɪt/",
+    "pos": "n./v.",
+    "meaning": "轨道；绕轨道运行",
+    "example": "Navigation satellites orbit thousands of kilometers above Earth.",
+    "exampleCn": "导航卫星在距离地球数千公里的轨道上运行。"
+  },
+  {
+    "id": "c4-d6-49",
+    "word": "planet",
+    "phonetic": "/ˈplænɪt/",
+    "pos": "n.",
+    "meaning": "行星；地球",
+    "example": "Everyday green choices help protect our shared planet.",
+    "exampleCn": "日常的绿色选择有助于保护我们共同的地球。"
+  },
+  {
+    "id": "c4-d6-50",
+    "word": "material",
+    "phonetic": "/məˈtɪəriəl/",
+    "pos": "n./adj.",
+    "meaning": "材料；素材；物质的",
+    "example": "Bamboo is a fast-growing material used in eco-friendly furniture.",
+    "exampleCn": "竹子是一种生长迅速的材料，常用于环保家具。"
+  }
+]
