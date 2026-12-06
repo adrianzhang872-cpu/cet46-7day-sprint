@@ -22,7 +22,7 @@ function shuffleArray(arr) {
 
 export default function App() {
   const [state, setState] = useState(() => loadState());
-  const [session, setSession] = useState(null); // { levelKey, title, words }
+  const [session, setSession] = useState(null);
 
   useEffect(() => {
     return initSpeechUnlock();
@@ -143,12 +143,60 @@ export default function App() {
     });
   }, [activeLevel]);
 
+  const handleSaveDraft = useCallback(
+    (sessionKey, draft) => {
+      if (!activeLevel || !sessionKey) return;
+      setState((prev) => {
+        const cur = prev.progress[activeLevel];
+        return {
+          ...prev,
+          progress: {
+            ...prev.progress,
+            [activeLevel]: {
+              ...cur,
+              drafts: {
+                ...(cur.drafts || {}),
+                [sessionKey]: draft,
+              },
+            },
+          },
+        };
+      });
+    },
+    [activeLevel]
+  );
+
+  const handleClearDraft = useCallback(
+    (sessionKey) => {
+      if (!activeLevel || !sessionKey) return;
+      setState((prev) => {
+        const cur = prev.progress[activeLevel];
+        if (!cur.drafts || !(sessionKey in cur.drafts)) return prev;
+        const nextDrafts = { ...cur.drafts };
+        delete nextDrafts[sessionKey];
+        return {
+          ...prev,
+          progress: {
+            ...prev.progress,
+            [activeLevel]: {
+              ...cur,
+              drafts: nextDrafts,
+            },
+          },
+        };
+      });
+    },
+    [activeLevel]
+  );
+
   const handleStartDay = useCallback(
     (dayNum) => {
-      if (!activeLevel) return;
+      if (!activeLevel || !levelProgress) return;
       const levelInfo = LEVEL_DATA[activeLevel];
       const dayMeta = levelInfo.days.find((d) => d.day === dayNum);
-      const words = getWordsForLevelDay(activeLevel, dayNum);
+      const sessionKey = `day-${dayNum}`;
+      const baseTitle = `${levelInfo.shortLabel} Day ${dayNum} · ${dayMeta?.title || ''}`;
+
       setState((prev) => {
         const cur = prev.progress[activeLevel];
         const filtered = cur.recentDays.filter((d) => d !== dayNum);
@@ -163,13 +211,60 @@ export default function App() {
           },
         };
       });
-      setSession({
-        levelKey: activeLevel,
-        title: `${levelInfo.shortLabel} Day ${dayNum} · ${dayMeta?.title || ''}`,
-        words,
-      });
+
+      // 1. Resume unfinished mid-round draft if present
+      const draft = levelProgress.drafts?.[sessionKey];
+      if (
+        draft &&
+        Array.isArray(draft.queueIds) &&
+        draft.index < draft.queueIds.length
+      ) {
+        const draftWords = draft.queueIds
+          .map((id) => levelInfo.wordById[id])
+          .filter(Boolean);
+        if (draftWords.length > 0 && draft.index < draftWords.length) {
+          setSession({
+            levelKey: activeLevel,
+            sessionKey,
+            title: baseTitle,
+            words: draftWords,
+            initialIndex: draft.index,
+            initialMode: draft.mode || 'flashcard',
+            initialStats: draft.stats || { known: 0, wrong: 0 },
+          });
+          return;
+        }
+      }
+
+      // 2. Otherwise start with unmastered words for this day (skip already mastered)
+      const allDayWords = getWordsForLevelDay(activeLevel, dayNum);
+      const masteredSet = new Set(levelProgress.masteredIds);
+      const unmastered = allDayWords.filter((w) => !masteredSet.has(w.id));
+
+      if (unmastered.length > 0) {
+        setSession({
+          levelKey: activeLevel,
+          sessionKey,
+          title: baseTitle,
+          words: unmastered,
+          initialIndex: 0,
+          initialMode: 'flashcard',
+          initialStats: { known: 0, wrong: 0 },
+        });
+      } else {
+        // All 50 mastered -> enter full-day review mode
+        setSession({
+          levelKey: activeLevel,
+          sessionKey,
+          title: `${baseTitle}（复习）`,
+          words: allDayWords,
+          initialIndex: 0,
+          initialMode: 'flashcard',
+          initialStats: { known: 0, wrong: 0 },
+        });
+      }
     },
-    [activeLevel]
+    [activeLevel, levelProgress]
   );
 
   const handleStartReviewTwoDays = useCallback(() => {
@@ -188,13 +283,43 @@ export default function App() {
           : [1, 2];
 
     const uniqueDays = Array.from(new Set(targetDays)).sort((a, b) => a - b);
+    const sessionKey = `review-${uniqueDays.join('-')}`;
+    const baseTitle = `${levelInfo.shortLabel}复习 Day ${uniqueDays.join(' & ')}`;
+
+    const draft = levelProgress.drafts?.[sessionKey];
+    if (
+      draft &&
+      Array.isArray(draft.queueIds) &&
+      draft.index < draft.queueIds.length
+    ) {
+      const draftWords = draft.queueIds
+        .map((id) => levelInfo.wordById[id])
+        .filter(Boolean);
+      if (draftWords.length > 0 && draft.index < draftWords.length) {
+        setSession({
+          levelKey: activeLevel,
+          sessionKey,
+          title: baseTitle,
+          words: draftWords,
+          initialIndex: draft.index,
+          initialMode: draft.mode || 'flashcard',
+          initialStats: draft.stats || { known: 0, wrong: 0 },
+        });
+        return;
+      }
+    }
+
     const words = shuffleArray(
       uniqueDays.flatMap((d) => getWordsForLevelDay(activeLevel, d))
     );
     setSession({
       levelKey: activeLevel,
-      title: `${levelInfo.shortLabel}复习 Day ${uniqueDays.join(' & ')}`,
+      sessionKey,
+      title: baseTitle,
       words,
+      initialIndex: 0,
+      initialMode: 'flashcard',
+      initialStats: { known: 0, wrong: 0 },
     });
   }, [activeLevel, levelProgress]);
 
@@ -207,8 +332,12 @@ export default function App() {
     if (words.length === 0) return;
     setSession({
       levelKey: activeLevel,
+      sessionKey: 'wrong-book',
       title: `${levelInfo.shortLabel}错题本专项练`,
       words: shuffleArray(words),
+      initialIndex: 0,
+      initialMode: 'flashcard',
+      initialStats: { known: 0, wrong: 0 },
     });
   }, [activeLevel, levelProgress]);
 
@@ -228,9 +357,14 @@ export default function App() {
         />
       ) : session ? (
         <StudyView
+          key={`${session.levelKey}-${session.sessionKey}`}
           levelKey={session.levelKey}
+          sessionKey={session.sessionKey}
           title={session.title}
           initialWords={session.words}
+          initialIndex={session.initialIndex}
+          initialMode={session.initialMode}
+          initialStats={session.initialStats}
           accent={state.accent}
           theme={state.theme}
           onBack={() => setSession(null)}
@@ -239,6 +373,8 @@ export default function App() {
           onMarkMastered={handleMarkMastered}
           onMarkWrong={handleMarkWrong}
           onRecordCheckIn={handleRecordCheckIn}
+          onSaveDraft={handleSaveDraft}
+          onClearDraft={handleClearDraft}
         />
       ) : (
         <HomeView

@@ -13,25 +13,54 @@ const EMPTY_LEVEL_PROGRESS = {
   wrongIds: [],
   checkIns: [],
   recentDays: [],
+  drafts: {}, // { [sessionKey]: { queueIds: string[], index: number, mode: string, stats: { known, wrong } } }
 };
 
+function sanitizeDrafts(rawDrafts) {
+  if (!rawDrafts || typeof rawDrafts !== 'object') return {};
+  const clean = {};
+  for (const [k, v] of Object.entries(rawDrafts)) {
+    if (
+      v &&
+      typeof v === 'object' &&
+      Array.isArray(v.queueIds) &&
+      typeof v.index === 'number'
+    ) {
+      clean[k] = {
+        queueIds: v.queueIds,
+        index: v.index,
+        mode: typeof v.mode === 'string' ? v.mode : 'flashcard',
+        stats:
+          v.stats && typeof v.stats === 'object'
+            ? {
+                known: Number(v.stats.known) || 0,
+                wrong: Number(v.stats.wrong) || 0,
+              }
+            : { known: 0, wrong: 0 },
+      };
+    }
+  }
+  return clean;
+}
+
 function sanitizeLevelProgress(raw) {
-  if (!raw || typeof raw !== 'object') return { ...EMPTY_LEVEL_PROGRESS };
+  if (!raw || typeof raw !== 'object') return { ...EMPTY_LEVEL_PROGRESS, drafts: {} };
   return {
     masteredIds: Array.isArray(raw.masteredIds) ? raw.masteredIds : [],
     wrongIds: Array.isArray(raw.wrongIds) ? raw.wrongIds : [],
     checkIns: Array.isArray(raw.checkIns) ? raw.checkIns : [],
     recentDays: Array.isArray(raw.recentDays) ? raw.recentDays : [],
+    drafts: sanitizeDrafts(raw.drafts),
   };
 }
 
 const DEFAULT_STATE = {
-  selectedLevel: null, // null -> show CET-4 / CET-6 chooser screen first
+  selectedLevel: null,
   accent: 'US',
   theme: 'dark',
   progress: {
-    cet4: { ...EMPTY_LEVEL_PROGRESS },
-    cet6: { ...EMPTY_LEVEL_PROGRESS },
+    cet4: { ...EMPTY_LEVEL_PROGRESS, drafts: {} },
+    cet6: { ...EMPTY_LEVEL_PROGRESS, drafts: {} },
   },
 };
 
@@ -56,8 +85,8 @@ export function loadState() {
     return {
       ...DEFAULT_STATE,
       progress: {
-        cet4: { ...EMPTY_LEVEL_PROGRESS },
-        cet6: { ...EMPTY_LEVEL_PROGRESS },
+        cet4: { ...EMPTY_LEVEL_PROGRESS, drafts: {} },
+        cet6: { ...EMPTY_LEVEL_PROGRESS, drafts: {} },
       },
     };
   }
@@ -76,7 +105,7 @@ export function resetLevelProgress(currentState, levelKey) {
     ...currentState,
     progress: {
       ...currentState.progress,
-      [levelKey]: { ...EMPTY_LEVEL_PROGRESS },
+      [levelKey]: { ...EMPTY_LEVEL_PROGRESS, drafts: {} },
     },
   };
   saveState(next);
